@@ -105,3 +105,18 @@ rsi-analysis/
 - 美股开高低收统一调整到 Adj Close 口径
 - RSI、EMA60、布林带、回测与技术分析使用同一批数据快照
 - 批量更新仅运行行情/净值、RSI、技术指标、报告与图表，不调用 LLM 服务
+
+## 跨电脑安装与本地预览
+
+```bash
+git clone https://github.com/18605887196a-png/rsi-analysis.git
+cd rsi-analysis
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+```
+
+生成本地结果可运行 `bash batch_update.sh`。批处理明确传入 `--no-llm`：行情更新、RSI/技术指标计算和报告保留，LLM 调用、LLM 分析及建议保持关闭。Dashboard 输出位于 `result/`，可用 `python3 -m http.server 8000 -d result` 本地预览。
+
+个人账户文件、密钥、Cookie 和凭据不得加入新提交。新增本机缓存、Python 字节码及 `.env` 文件已通过 `.gitignore` 排除；忽略规则不会自动移除已被 Git 跟踪的文件。

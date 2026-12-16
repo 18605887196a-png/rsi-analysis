@@ -1,2 +1,13 @@
 # PNG chart images are intentionally excluded from this repository.
 *.png
+
+# Local caches and machine-specific credentials
+__pycache__/
+*.py[cod]
+.wrangler/
+.env
+.env.*
+!.env.example
+
+# Personal account data: prevents adding new untracked files; tracked files need separate review.
+portfolio/

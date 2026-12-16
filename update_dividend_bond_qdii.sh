@@ -22,23 +22,18 @@ echo "时间: $(date '+%Y-%m-%d %H:%M:%S')"
 echo "======================================================"
 
 # 红利/固收/QDII 用 --symbols(批次 44 只);私募/大宗/A股/宽基指数/质量因子 用 --categories 动态纳入
-# (private/commodity/cn_stock/broad/quality)
+# (private/commodity/cn_stock/broad；不扩展到质量因子/主题资产)
 # 新增标的加到 index.html 对应 tab 的 CODES 集合或 watchlist 声明即自动进 --categories,无需改本脚本
-"$PYTHON" update_all.py --force --no-open --symbols $ALL_SYMS --categories commodity private cn_stock broad quality
+"$PYTHON" update_all.py --force --no-open --no-llm --symbols $ALL_SYMS --categories commodity private cn_stock broad
 
 # === 全量多维评分 + 重建 embedded_data.js (首页"今日机会"条依赖 scoring) ===
 # update_all 只刷新三类数据;评分扫描 result/ 下全量 *_rsi.json,算出 action/opportunity_score
 # 并 update_manifest 重建 embedded_data.js,使首页"今日机会"条在出现买入信号时自动亮起。
 # run_scoring 末尾会尝试 open 网页(无头环境快速失败,不影响退出码);用 `|| echo` 容错,
-# 失败不中断后续 VIX/红利估值/副本同步。
+# 失败不中断后续红利估值/副本同步；VIX 已由 update_all 独立刷新。
 "$PYTHON" main.py --score || echo "⚠️ 评分步骤失败,首页今日机会条可能缺 scoring" >&2
 
-# VIX 是独立展示模块，失败不影响主批次结果
-"$PYTHON" lib/vix_distribution.py || echo "⚠️ VIX 分布刷新失败，主分析已完成" >&2
-
-# 核心关注"超卖距离表"(距 RSI 35/30/25/22 还需跌多少+触达价, OVERSOLD_DISTANCE 注入 index.html)
-# 独立展示模块，失败不影响主批次结果
-"$PYTHON" lib/oversold_distance.py || echo "⚠️ 超卖距离刷新失败，主分析已完成" >&2
+# 超卖距离表已由 update_all 在主分析循环中用同一数据帧更新并校验；禁止独立重取行情。
 
 # === 重新生成 红利估值结论.html (dividend-valuation 技能,独立于人机) ===
 # 网页入口 /dividend-valuation/result/红利估值结论.html 依赖此报告;它靠理杏仁数据重建,

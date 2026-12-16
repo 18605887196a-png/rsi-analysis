@@ -128,9 +128,9 @@ prefix 规则：美股→`us_stock`，A股股票→`cn_stock`，A股基金→`fu
 - 图表生成: `lib/chart_generator.py`
 - 结果目录: `result/`
 - 全量入口: `bash batch_update.sh`（每个标的一次取数，RSI 与技术分析共享快照）
+- VIX 分布: 每次 `update_all.py` 运行末尾自动刷新 Cboe 官方日收盘（只用已完成交易日；失败保留旧快照，不影响 RSI；不调用 LLM）
 
 ## 注意事项
-
 - 美股数据获取需要网络连接
 - A股股票数据来自腾讯财经，分批获取完整历史（约20年）
 - A股基金数据来自东方财富，可能有延迟

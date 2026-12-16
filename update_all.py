@@ -22,6 +22,9 @@ from technical_analysis import (build_dashboard_bollinger, format_technical_repo
                                 run_technical_analysis)
 from analyzer import RSIAnalyzer
 from morningstar_holders import fetch_morningstar_holders
+from oversold_distance import (FOCUS_CATEGORIES, compute_from_frame, core_symbols,
+                               get_category, load_category_sets, make_snapshot,
+                               update_index_html, validate_site)
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 RESULT_DIR = os.path.join(SCRIPT_DIR, 'result')
@@ -326,6 +329,7 @@ def main():
     parser.add_argument('--no-llm', action='store_true', help=argparse.SUPPRESS)  # 兼容旧命令；LLM 已停用
     parser.add_argument('--no-tech', action='store_true', help='跳过技术分析，只更新数据和 RSI')
     parser.add_argument('--data-only', action='store_true', help='只更新数据+RSI (阶段1)')
+    parser.add_argument('--skip-morningstar', action='store_true', help='跳过晨星持有人/规模附属数据抓取')
     parser.add_argument('--force', action='store_true', help='强制重新获取数据')
     parser.add_argument('--no-open', action='store_true', help='不自动打开浏览器')
     parser.add_argument('--symbols', nargs='+', help='只更新指定代码的标的 (如 --symbols 512890 515300 007280)')
@@ -359,6 +363,15 @@ def main():
     
     meta = load_meta()
     total = len(funds)
+    category_sets = load_category_sets()
+    expected_core_symbols = core_symbols(funds, category_sets)
+    selected_core_symbols = {
+        str(fund.get('symbol')) for fund in funds
+        if get_category(str(fund.get('symbol', '')), fund.get('data_type', ''), category_sets) in FOCUS_CATEGORIES
+        and not should_skip(fund, args)
+    }
+    oversold_updates = {}
+    oversold_errors = []
     target_count = 0
     ok = 0
     fail = 0
@@ -399,6 +412,12 @@ def main():
                     continue
                 merge_rsi_result(fund, rsi_result)
                 analyzer.save_files(rsi_result)
+                if symbol in expected_core_symbols:
+                    try:
+                        oversold_updates[symbol] = compute_from_frame(df, price_col, rsi_result['latest'])
+                    except Exception as e:
+                        oversold_errors.append((symbol, f'{type(e).__name__}: {e}'))
+                        print(f' [预计快照失败: {e}]', end='', flush=True)
                 print(' [RSI✓]', end='', flush=True)
 
             # === 阶段2: 技术指标，继续复用同一快照且总是刷新 ===
@@ -442,6 +461,8 @@ def main():
     print('', flush=True)
     print('--- 晨星持有人 + 规模变动 (仅红利/固收/QDII) ---', flush=True)
     for idx, fund in enumerate(funds):
+        if args.skip_morningstar:
+            continue
         symbol = fund.get('symbol', '')
         # 晨星阶段也遵循本次批次筛选，避免 --symbols 等选项意外触发全量网络抓取。
         if should_skip(fund, args):
@@ -480,6 +501,29 @@ def main():
     meta.pop('last_llm_ok', None)
     save_meta(meta)
 
+    # 预计快照只使用本轮主分析的同一 DataFrame；局部批次保留未变更核心记录，绝不取数补齐。
+    if selected_core_symbols:
+        if oversold_errors:
+            print('预计快照因主数据/RSI对齐校验失败而阻止发布: ' + '; '.join(f'{s}: {e}' for s, e in oversold_errors), file=sys.stderr, flush=True)
+            raise SystemExit(2)
+        try:
+            dist = make_snapshot(oversold_updates, expected_core_symbols, merge_existing=True)
+            update_index_html(dist)
+            verification = validate_site(expected_symbols=expected_core_symbols)
+            print(f"  [预计快照✓] {verification['snapshot']}/{verification['core']} 核心资产；日期、RSI、价格及 data.js/embedded_data.js 对齐", flush=True)
+        except Exception as e:
+            print(f'预计快照生成/校验失败，禁止后续发布: {type(e).__name__}: {e}', file=sys.stderr, flush=True)
+            raise SystemExit(2)
+
+    # VIX 是独立日收盘数据。挂在核心入口，确保定时任务直接调用 update_all.py 时也会刷新。
+    # 外部源失败时保留上次快照，不影响 RSI 主批次成功/失败状态；该模块不会调用 LLM。
+    try:
+        from lib.vix_distribution import main as refresh_vix_distribution
+        if not refresh_vix_distribution():
+            print('  ⚠️ VIX 分布未刷新；沿用旧快照，不中断 RSI 主批次', file=sys.stderr, flush=True)
+    except Exception as e:
+        print(f'  ⚠️ VIX 分布刷新异常；不影响 RSI 主批次: {type(e).__name__}: {e}', file=sys.stderr, flush=True)
+
     print('', flush=True)
     print('=' * 55, flush=True)
     print(f'更新完成! [{now_str()}]', flush=True)
@@ -496,4 +540,6 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    _ok, _fail = main()
+    if _fail:
+        sys.exit(2)
