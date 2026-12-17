@@ -3,44 +3,39 @@
   "asset_name": "长江电力",
   "data_type": "cn_stock",
   "data_type_label": "A股",
-  "total_records": 5182,
+  "total_records": 5183,
   "date_range": {
     "start": "2003-11-18",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
   "fund_years": 23.1,
   "data_quality": {
     "data_source": "Sina CN stock K-line",
     "price_basis": "close",
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "latest_verified": null,
     "expected_records": null,
-    "parsed_records": 5182,
+    "parsed_records": 5183,
     "max_gap_days": null,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-16",
-    "price": 30.67,
+    "date": "2026-12-17",
+    "price": 30.37,
     "display_nav": null,
     "cumulative_nav": null,
     "display_daily_change": null,
-    "rsi": 51.0,
-    "rsi_7": 47.0,
-    "percentile": 50.9,
-    "status": "强势区",
-    "suggestion": "可继续持有，关注回调机会",
-    "daily_change": 0.16,
-    "rsi_updated": "2026-12-16 23:23:13"
+    "rsi": 46.0,
+    "rsi_7": 36.2,
+    "percentile": 32.9,
+    "status": "弱势区",
+    "suggestion": "可开始关注，等待更好入场点",
+    "daily_change": -0.98,
+    "rsi_updated": "2026-12-17 13:27:07"
   },
   "recent_rsi": [
-    {
-      "date": "2026-11-27",
-      "rsi": 60.2,
-      "percentile": 77.7
-    },
     {
       "date": "2026-11-30",
       "rsi": 57.4,
@@ -104,7 +99,12 @@
     {
       "date": "2026-12-16",
       "rsi": 51.0,
-      "percentile": 50.9
+      "percentile": 51.0
+    },
+    {
+      "date": "2026-12-17",
+      "rsi": 46.0,
+      "percentile": 32.9
     }
   ],
   "stats": {
@@ -112,7 +112,7 @@
     "median": 50.7,
     "min": 13.9,
     "max": 90.8,
-    "total": 5168,
+    "total": 5169,
     "oversold_pct": 3.4,
     "overbought_pct": 5.3,
     "percentile_values": {
@@ -136,7 +136,7 @@
       "90": 66.7,
       "95": 70.3
     },
-    "current_percentile": 50.9,
+    "current_percentile": 32.9,
     "distribution": [
       {
         "range": "10-15",
@@ -175,7 +175,7 @@
       },
       {
         "range": "45-50",
-        "count": 934,
+        "count": 935,
         "percent": 18.1
       },
       {
@@ -669,14 +669,14 @@
     }
   },
   "bollinger": {
-    "ma20": 31.0365,
-    "upper": 31.9611,
-    "lower": 30.1119,
-    "current_price": 30.67,
-    "percent_b": 30.2,
-    "bandwidth": 5.96,
-    "dist_to_lower": 1.85,
-    "dist_to_upper": -4.04,
+    "ma20": 31.011,
+    "upper": 31.9786,
+    "lower": 30.0434,
+    "current_price": 30.37,
+    "percent_b": 16.9,
+    "bandwidth": 6.24,
+    "dist_to_lower": 1.09,
+    "dist_to_upper": -5.03,
     "position": "中轨下方",
     "signal": "偏弱",
     "period": 20
@@ -684,8 +684,8 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 47.0,
-      "percentile": 41.5,
+      "value": 36.2,
+      "percentile": 18.5,
       "zone": "偏弱",
       "mean": 51.2,
       "min": 8.2,
@@ -693,17 +693,17 @@
     },
     "RSI_14": {
       "period": 14,
-      "value": 51.0,
-      "percentile": 50.9,
-      "zone": "偏强",
+      "value": 46.0,
+      "percentile": 32.9,
+      "zone": "偏弱",
       "mean": 51.2,
       "min": 13.9,
       "max": 90.8
     },
     "RSI_28": {
       "period": 28,
-      "value": 54.4,
-      "percentile": 67.1,
+      "value": 51.9,
+      "percentile": 55.7,
       "zone": "偏强",
       "mean": 51.1,
       "min": 21.7,
@@ -713,11 +713,11 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 51.0,
+    "current_rsi": 46.0,
     "中性": {
       "count": 20,
-      "avg_5d_return": 1.61,
-      "win_rate": 86.7
+      "avg_5d_return": 1.71,
+      "win_rate": 93.3
     },
     "偏强": {
       "count": 26,
@@ -736,8 +736,8 @@
     }
   },
   "weekly_rsi": {
-    "value": 64.5,
-    "percentile": 83.9,
+    "value": 61.1,
+    "percentile": 76.3,
     "zone": "偏强",
     "mean": 52.3,
     "min": 19.0,

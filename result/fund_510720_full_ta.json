@@ -1,99 +1,94 @@
 {
   "data_type": "cn_fund",
   "is_fund": true,
-  "total_records": 634,
+  "total_records": 635,
   "date_range": {
     "start": "2024-04-30",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
-  "latest_price": 0.9942,
-  "cumulative_nav": 1.1006,
-  "analysis_price": 1.1006,
-  "latest_date": "2026-12-16",
+  "latest_price": 0.989,
+  "cumulative_nav": 1.0954,
+  "analysis_price": 1.0954,
+  "latest_date": "2026-12-17",
   "data_quality": {
-    "source": "Eastmoney pingzhongdata",
+    "source": "Eastmoney pingzhongdata + F10 tail",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "latest_verified": true,
-    "expected_records": 634,
-    "parsed_records": 634,
+    "expected_records": 635,
+    "parsed_records": 635,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 1.1028,
-    "EMA5_prev": 1.104,
-    "EMA10": 1.103,
-    "EMA10_prev": 1.1035,
-    "EMA20": 1.1052,
-    "EMA20_prev": 1.1057,
-    "EMA50": 1.1138,
-    "EMA50_prev": 1.1144,
-    "EMA60": 1.1152,
-    "EMA60_prev": 1.1157,
-    "EMA100": 1.1152,
-    "EMA100_prev": 1.1155,
-    "EMA200": 1.1035,
+    "EMA5": 1.1004,
+    "EMA5_prev": 1.1028,
+    "EMA10": 1.1016,
+    "EMA10_prev": 1.103,
+    "EMA20": 1.1042,
+    "EMA20_prev": 1.1052,
+    "EMA50": 1.1131,
+    "EMA50_prev": 1.1138,
+    "EMA60": 1.1146,
+    "EMA60_prev": 1.1152,
+    "EMA100": 1.1148,
+    "EMA100_prev": 1.1152,
+    "EMA200": 1.1034,
     "EMA200_prev": 1.1035
   },
   "ma_alignment": "均线缠绕",
   "price_vs_ma": {
     "EMA5": {
       "position": "下方",
-      "pct": -0.2
+      "pct": -0.45
     },
     "EMA10": {
       "position": "下方",
-      "pct": -0.22
+      "pct": -0.56
     },
     "EMA20": {
       "position": "下方",
-      "pct": -0.42
+      "pct": -0.8
     },
     "EMA50": {
       "position": "下方",
-      "pct": -1.19
+      "pct": -1.59
     },
     "EMA60": {
       "position": "下方",
-      "pct": -1.31
+      "pct": -1.72
     },
     "EMA100": {
       "position": "下方",
-      "pct": -1.31
+      "pct": -1.74
     },
     "EMA200": {
       "position": "下方",
-      "pct": -0.26
+      "pct": -0.73
     }
   },
   "ema60": {
-    "price": 1.1006,
-    "value": 1.1152,
-    "distance_pct": -1.31,
+    "price": 1.0954,
+    "value": 1.1146,
+    "distance_pct": -1.72,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 1.1006,
-    "value": 1.1152,
-    "distance_pct": -1.31,
+    "price": 1.0954,
+    "value": 1.1146,
+    "distance_pct": -1.72,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": -0.0039,
-    "DEA": -0.005,
-    "MACD_hist": 0.0023,
-    "DIF_prev": -0.004,
-    "DEA_prev": -0.0053,
+    "DIF": -0.0043,
+    "DEA": -0.0049,
+    "MACD_hist": 0.0013,
+    "DIF_prev": -0.0039,
+    "DEA_prev": -0.005,
     "signal": "DIF>DEA多头",
     "trend": [
-      {
-        "DIF": -0.0052,
-        "DEA": -0.0063,
-        "hist": 0.0021
-      },
       {
         "DIF": -0.005,
         "DEA": -0.006,
@@ -113,6 +108,11 @@
         "DIF": -0.0039,
         "DEA": -0.005,
         "hist": 0.0023
+      },
+      {
+        "DIF": -0.0043,
+        "DEA": -0.0049,
+        "hist": 0.0013
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 1.1148,
-    "ma20": 1.1034,
-    "lower": 1.0919,
-    "current_price": 1.1006,
-    "percent_b": 38.0,
-    "bandwidth": 2.07,
-    "dist_to_lower": 0.8,
-    "dist_to_upper": -1.27,
+    "upper": 1.1137,
+    "ma20": 1.1025,
+    "lower": 1.0913,
+    "current_price": 1.0954,
+    "percent_b": 18.2,
+    "bandwidth": 2.02,
+    "dist_to_lower": 0.37,
+    "dist_to_upper": -1.64,
     "position": "中轨下方",
     "series": {
       "dates": [
-        "2026-09-16",
         "2026-09-17",
         "2026-09-18",
         "2026-09-21",
@@ -194,10 +193,10 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "upper": [
-        1.1939,
         1.1959,
         1.1981,
         1.1974,
@@ -256,10 +255,10 @@
         1.1236,
         1.1205,
         1.1183,
-        1.1148
+        1.1148,
+        1.1137
       ],
       "mid": [
-        1.1661,
         1.1651,
         1.1637,
         1.1624,
@@ -318,10 +317,10 @@
         1.1061,
         1.1052,
         1.1044,
-        1.1034
+        1.1034,
+        1.1025
       ],
       "lower": [
-        1.1383,
         1.1342,
         1.1293,
         1.1274,
@@ -380,10 +379,10 @@
         1.0885,
         1.0898,
         1.0905,
-        1.0919
+        1.0919,
+        1.0913
       ],
       "price": [
-        1.1399,
         1.1339,
         1.1298,
         1.1456,
@@ -442,7 +441,8 @@
         1.1019,
         1.1068,
         1.1039,
-        1.1006
+        1.1006,
+        1.0954
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": -0.26,
-    "10d": 0.08,
-    "20d": -1.88,
-    "50d": -3.2,
-    "100d": 1.41,
-    "200d": 2.33,
+    "5d": -0.92,
+    "10d": -0.21,
+    "20d": -1.53,
+    "50d": -4.97,
+    "100d": -1.18,
+    "200d": 1.82,
     "max_drawdown": -13.32
   },
   "support_resistance": {
@@ -478,26 +478,26 @@
       1.1063,
       1.1409
     ],
-    "current_price": 1.1006
+    "current_price": 1.0954
   },
   "trend_strength": {
     "direction": "横盘",
     "strength": "无",
-    "deviation_pct": -0.25,
-    "slope_10d": 0.26,
+    "deviation_pct": -0.64,
+    "slope_10d": 0.43,
     "ma_period": 20,
-    "ma_value": 1.1034
+    "ma_value": 1.1025
   },
   "rsi_divergence": null,
   "signal_summary": {
     "bull": 1,
-    "bear": 0,
-    "overall": "偏多",
+    "bear": 1,
+    "overall": "多空交织",
     "details": [
-      "基金类资产无OHLC/量价数据，以净值RSI+均线趋势为主，信号项较少属正常"
+      "MACD红柱收敛(多头动能衰减)"
     ]
   },
   "symbol": "510720",
   "asset_name": "国泰上证国有企业红利ETF",
-  "ta_updated": "2026-12-16 23:13:45"
+  "ta_updated": "2026-12-17 13:16:30"
 }
