@@ -1,99 +1,94 @@
 {
   "data_type": "cn_auto",
   "is_fund": true,
-  "total_records": 1621,
+  "total_records": 1622,
   "date_range": {
     "start": "2020-01-19",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
-  "latest_price": 1.1811,
-  "cumulative_nav": 1.1811,
-  "analysis_price": 1.1811,
-  "latest_date": "2026-12-16",
+  "latest_price": 1.1895,
+  "cumulative_nav": 1.1895,
+  "analysis_price": 1.1895,
+  "latest_date": "2026-12-17",
   "data_quality": {
     "source": "Sina fund NAV",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "latest_verified": null,
     "expected_records": null,
-    "parsed_records": 1621,
+    "parsed_records": 1622,
     "max_gap_days": null,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 1.1859,
-    "EMA5_prev": 1.1883,
-    "EMA10": 1.1909,
-    "EMA10_prev": 1.1931,
-    "EMA20": 1.1998,
-    "EMA20_prev": 1.2018,
-    "EMA50": 1.2324,
-    "EMA50_prev": 1.2345,
-    "EMA60": 1.2419,
-    "EMA60_prev": 1.244,
-    "EMA100": 1.2703,
-    "EMA100_prev": 1.2721,
-    "EMA200": 1.3016,
-    "EMA200_prev": 1.3028
+    "EMA5": 1.1871,
+    "EMA5_prev": 1.1859,
+    "EMA10": 1.1906,
+    "EMA10_prev": 1.1909,
+    "EMA20": 1.1988,
+    "EMA20_prev": 1.1998,
+    "EMA50": 1.2307,
+    "EMA50_prev": 1.2324,
+    "EMA60": 1.2402,
+    "EMA60_prev": 1.2419,
+    "EMA100": 1.2687,
+    "EMA100_prev": 1.2703,
+    "EMA200": 1.3005,
+    "EMA200_prev": 1.3016
   },
   "ma_alignment": "空头排列",
   "price_vs_ma": {
     "EMA5": {
-      "position": "下方",
-      "pct": -0.4
+      "position": "上方",
+      "pct": 0.2
     },
     "EMA10": {
       "position": "下方",
-      "pct": -0.82
+      "pct": -0.09
     },
     "EMA20": {
       "position": "下方",
-      "pct": -1.56
+      "pct": -0.78
     },
     "EMA50": {
       "position": "下方",
-      "pct": -4.16
+      "pct": -3.35
     },
     "EMA60": {
       "position": "下方",
-      "pct": -4.9
+      "pct": -4.09
     },
     "EMA100": {
       "position": "下方",
-      "pct": -7.02
+      "pct": -6.24
     },
     "EMA200": {
       "position": "下方",
-      "pct": -9.26
+      "pct": -8.54
     }
   },
   "ema60": {
-    "price": 1.1811,
-    "value": 1.2419,
-    "distance_pct": -4.9,
+    "price": 1.1895,
+    "value": 1.2402,
+    "distance_pct": -4.09,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 1.1811,
-    "value": 1.2419,
-    "distance_pct": -4.9,
+    "price": 1.1895,
+    "value": 1.2402,
+    "distance_pct": -4.09,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": -0.0137,
-    "DEA": -0.0147,
-    "MACD_hist": 0.002,
-    "DIF_prev": -0.0136,
-    "DEA_prev": -0.0149,
+    "DIF": -0.0129,
+    "DEA": -0.0143,
+    "MACD_hist": 0.0028,
+    "DIF_prev": -0.0137,
+    "DEA_prev": -0.0147,
     "signal": "DIF>DEA多头",
     "trend": [
-      {
-        "DIF": -0.0134,
-        "DEA": -0.0163,
-        "hist": 0.0059
-      },
       {
         "DIF": -0.0133,
         "DEA": -0.0157,
@@ -113,6 +108,11 @@
         "DIF": -0.0137,
         "DEA": -0.0147,
         "hist": 0.002
+      },
+      {
+        "DIF": -0.0129,
+        "DEA": -0.0143,
+        "hist": 0.0028
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 1.2103,
-    "ma20": 1.1949,
-    "lower": 1.1795,
-    "current_price": 1.1811,
-    "percent_b": 5.2,
-    "bandwidth": 2.57,
-    "dist_to_lower": 0.14,
-    "dist_to_upper": -2.41,
+    "upper": 1.21,
+    "ma20": 1.1945,
+    "lower": 1.179,
+    "current_price": 1.1895,
+    "percent_b": 34.0,
+    "bandwidth": 2.59,
+    "dist_to_lower": 0.89,
+    "dist_to_upper": -1.69,
     "position": "中轨下方",
     "series": {
       "dates": [
-        "2026-09-16",
         "2026-09-17",
         "2026-09-18",
         "2026-09-21",
@@ -194,10 +193,10 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "upper": [
-        1.3574,
         1.3571,
         1.3561,
         1.3573,
@@ -256,10 +255,10 @@
         1.2136,
         1.2117,
         1.2109,
-        1.2103
+        1.2103,
+        1.21
       ],
       "mid": [
-        1.3401,
         1.3395,
         1.3391,
         1.3397,
@@ -318,10 +317,10 @@
         1.1989,
         1.1975,
         1.1961,
-        1.1949
+        1.1949,
+        1.1945
       ],
       "lower": [
-        1.3228,
         1.322,
         1.322,
         1.3222,
@@ -380,10 +379,10 @@
         1.1843,
         1.1833,
         1.1814,
-        1.1795
+        1.1795,
+        1.179
       ],
       "price": [
-        1.3251,
         1.3323,
         1.3389,
         1.3495,
@@ -442,7 +441,8 @@
         1.1897,
         1.1853,
         1.1815,
-        1.1811
+        1.1811,
+        1.1895
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": -1.68,
-    "10d": -1.81,
-    "20d": -2.08,
-    "50d": -11.32,
-    "100d": -12.35,
-    "200d": -14.49,
+    "5d": -0.07,
+    "10d": -1.32,
+    "20d": -0.69,
+    "50d": -10.23,
+    "100d": -11.52,
+    "200d": -14.03,
     "max_drawdown": -19.23
   },
   "support_resistance": {
@@ -471,34 +471,35 @@
     "78.6%": 1.2315
   },
   "auto_sr": {
-    "supports": [],
+    "supports": [
+      1.1849
+    ],
     "resistances": [
       1.2013,
       1.2452,
       1.3318
     ],
-    "current_price": 1.1811
+    "current_price": 1.1895
   },
   "trend_strength": {
     "direction": "下跌",
     "strength": "无",
-    "deviation_pct": -1.15,
-    "slope_10d": -2.02,
+    "deviation_pct": -0.42,
+    "slope_10d": -1.1,
     "ma_period": 20,
-    "ma_value": 1.1949
+    "ma_value": 1.1945
   },
   "rsi_divergence": null,
   "signal_summary": {
-    "bull": 3,
+    "bull": 1,
     "bear": 3,
-    "overall": "多空交织",
+    "overall": "偏空",
     "details": [
-      "RSI=26.1 超卖",
       "MACD红柱收敛(多头动能衰减)",
       "均线空头排列"
     ]
   },
   "symbol": "007729",
   "asset_name": "招商普盛全球配置(QDII)人民币A",
-  "ta_updated": "2026-12-17 13:01:38"
+  "ta_updated": "2026-12-18 13:40:05"
 }
