@@ -3,60 +3,54 @@
   "asset_name": "华泰柏瑞中证2000ETF",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 794,
+  "total_records": 795,
   "date_range": {
     "start": "2023-09-06",
-    "end": "2026-12-18"
+    "end": "2026-12-21"
   },
   "fund_years": 3.3,
   "data_quality": {
     "data_source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "latest_verified": true,
-    "expected_records": 794,
-    "parsed_records": 794,
+    "expected_records": 795,
+    "parsed_records": 795,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-18",
-    "price": 1.1841,
-    "display_nav": 1.1841,
-    "cumulative_nav": 1.1841,
-    "display_daily_change": -0.75,
-    "rsi": 47.9,
-    "rsi_7": 49.8,
-    "percentile": 38.7,
-    "status": "弱势区",
-    "suggestion": "可开始关注，等待更好入场点",
-    "daily_change": -0.75,
-    "rsi_updated": "2026-12-20 13:22:25"
+    "date": "2026-12-21",
+    "price": 1.214,
+    "display_nav": 1.214,
+    "cumulative_nav": 1.214,
+    "display_daily_change": 2.53,
+    "rsi": 53.1,
+    "rsi_7": 62.3,
+    "percentile": 53.9,
+    "status": "强势区",
+    "suggestion": "可继续持有，关注回调机会",
+    "daily_change": 2.53,
+    "rsi_updated": "2026-12-21 13:22:01"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-01",
-      "rsi": 48.2,
-      "percentile": 39.5
-    },
-    {
       "date": "2026-12-02",
       "rsi": 50.5,
-      "percentile": 45.1,
-      "daily_change": 1.57
+      "percentile": 45.1
     },
     {
       "date": "2026-12-03",
       "rsi": 50.9,
-      "percentile": 46.7,
+      "percentile": 46.6,
       "daily_change": 0.22
     },
     {
       "date": "2026-12-04",
       "rsi": 44.1,
-      "percentile": 25.8,
+      "percentile": 25.7,
       "daily_change": -4.64
     },
     {
@@ -80,7 +74,7 @@
     {
       "date": "2026-12-10",
       "rsi": 48.6,
-      "percentile": 40.4,
+      "percentile": 40.3,
       "daily_change": 1.61
     },
     {
@@ -98,7 +92,7 @@
     {
       "date": "2026-12-15",
       "rsi": 49.2,
-      "percentile": 41.8,
+      "percentile": 41.7,
       "daily_change": -0.4
     },
     {
@@ -110,7 +104,7 @@
     {
       "date": "2026-12-17",
       "rsi": 49.4,
-      "percentile": 42.1,
+      "percentile": 42.0,
       "daily_change": 0.56
     },
     {
@@ -118,14 +112,20 @@
       "rsi": 47.9,
       "percentile": 38.7,
       "daily_change": -0.75
+    },
+    {
+      "date": "2026-12-21",
+      "rsi": 53.1,
+      "percentile": 53.9,
+      "daily_change": 2.53
     }
   ],
   "stats": {
     "mean": 51.6,
-    "median": 51.8,
+    "median": 51.9,
     "min": 14.9,
     "max": 88.8,
-    "total": 780,
+    "total": 781,
     "oversold_pct": 3.7,
     "overbought_pct": 6.7,
     "percentile_values": {
@@ -138,18 +138,18 @@
       "35": 46.9,
       "40": 48.5,
       "45": 50.5,
-      "50": 51.8,
+      "50": 51.9,
       "55": 53.6,
       "60": 54.9,
-      "65": 56.7,
+      "65": 56.6,
       "70": 58.3,
       "75": 59.9,
       "80": 61.7,
-      "85": 63.5,
+      "85": 63.4,
       "90": 66.5,
       "95": 71.6
     },
-    "current_percentile": 38.7,
+    "current_percentile": 53.9,
     "distribution": [
       {
         "range": "10-15",
@@ -193,8 +193,8 @@
       },
       {
         "range": "50-55",
-        "count": 133,
-        "percent": 17.1
+        "count": 134,
+        "percent": 17.2
       },
       {
         "range": "55-60",
@@ -204,7 +204,7 @@
       {
         "range": "60-65",
         "count": 98,
-        "percent": 12.6
+        "percent": 12.5
       },
       {
         "range": "65-70",
@@ -219,7 +219,7 @@
       {
         "range": "75-80",
         "count": 16,
-        "percent": 2.1
+        "percent": 2.0
       },
       {
         "range": "80-85",
@@ -677,14 +677,14 @@
     }
   },
   "bollinger": {
-    "ma20": 1.17,
-    "upper": 1.2493,
-    "lower": 1.0906,
-    "current_price": 1.1841,
-    "percent_b": 58.9,
-    "bandwidth": 13.56,
-    "dist_to_lower": 8.57,
-    "dist_to_upper": -5.22,
+    "ma20": 1.1745,
+    "upper": 1.253,
+    "lower": 1.0961,
+    "current_price": 1.214,
+    "percent_b": 75.2,
+    "bandwidth": 13.36,
+    "dist_to_lower": 10.76,
+    "dist_to_upper": -3.11,
     "position": "中轨上方",
     "signal": "中性",
     "period": 20
@@ -692,36 +692,36 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 49.8,
-      "percentile": 43.5,
-      "zone": "偏弱",
+      "value": 62.3,
+      "percentile": 70.9,
+      "zone": "偏强",
       "mean": 52.0,
       "min": 8.6,
       "max": 96.2
     },
     "RSI_14": {
       "period": 14,
-      "value": 47.9,
-      "percentile": 38.7,
-      "zone": "偏弱",
+      "value": 53.1,
+      "percentile": 53.9,
+      "zone": "偏强",
       "mean": 51.6,
       "min": 14.9,
       "max": 88.8
     },
     "RSI_28": {
       "period": 28,
-      "value": 45.4,
-      "percentile": 23.8,
+      "value": 47.9,
+      "percentile": 34.7,
       "zone": "偏弱",
       "mean": 51.6,
       "min": 22.4,
       "max": 77.2
     },
-    "consensus": "多周期偏弱 (看涨潜力)"
+    "consensus": "多周期不一致 (震荡)"
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 47.9,
+    "current_rsi": 53.1,
     "超卖": {
       "count": 4,
       "avg_5d_return": 1.17,
@@ -738,24 +738,24 @@
       "win_rate": 26.3
     },
     "中性": {
-      "count": 19,
-      "avg_5d_return": -3.63,
-      "win_rate": 21.4
+      "count": 20,
+      "avg_5d_return": -3.29,
+      "win_rate": 26.7
     },
     "偏强": {
-      "count": 5,
-      "avg_5d_return": -4.04,
+      "count": 4,
+      "avg_5d_return": -4.42,
       "win_rate": 0.0
     }
   },
   "weekly_rsi": {
-    "value": 39.1,
-    "percentile": 19.4,
+    "value": 41.9,
+    "percentile": 23.1,
     "zone": "偏弱",
-    "mean": 53.7,
+    "mean": 53.6,
     "min": 24.0,
     "max": 77.6,
-    "total_weeks": 155,
-    "as_of": "2026-12-18"
+    "total_weeks": 156,
+    "as_of": "2026-12-25"
   }
 }

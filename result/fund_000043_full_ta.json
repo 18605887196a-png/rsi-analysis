@@ -1,99 +1,94 @@
 {
   "data_type": "cn_auto",
   "is_fund": true,
-  "total_records": 3289,
+  "total_records": 3290,
   "date_range": {
     "start": "2013-06-14",
-    "end": "2026-12-17"
+    "end": "2026-12-18"
   },
-  "latest_price": 5.611,
-  "cumulative_nav": 5.611,
-  "analysis_price": 5.611,
-  "latest_date": "2026-12-17",
+  "latest_price": 5.68,
+  "cumulative_nav": 5.68,
+  "analysis_price": 5.68,
+  "latest_date": "2026-12-18",
   "data_quality": {
     "source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "latest_verified": true,
-    "expected_records": 3289,
-    "parsed_records": 3289,
+    "expected_records": 3290,
+    "parsed_records": 3290,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 5.4633,
-    "EMA5_prev": 5.3895,
-    "EMA10": 5.4708,
-    "EMA10_prev": 5.4397,
-    "EMA20": 5.529,
-    "EMA20_prev": 5.5203,
-    "EMA50": 5.7217,
-    "EMA50_prev": 5.7262,
-    "EMA60": 5.7698,
-    "EMA60_prev": 5.7752,
-    "EMA100": 5.8846,
-    "EMA100_prev": 5.8901,
-    "EMA200": 5.9035,
-    "EMA200_prev": 5.9064
+    "EMA5": 5.5356,
+    "EMA5_prev": 5.4633,
+    "EMA10": 5.5089,
+    "EMA10_prev": 5.4708,
+    "EMA20": 5.5433,
+    "EMA20_prev": 5.529,
+    "EMA50": 5.7201,
+    "EMA50_prev": 5.7217,
+    "EMA60": 5.7669,
+    "EMA60_prev": 5.7698,
+    "EMA100": 5.8805,
+    "EMA100_prev": 5.8846,
+    "EMA200": 5.9013,
+    "EMA200_prev": 5.9035
   },
-  "ma_alignment": "空头排列",
+  "ma_alignment": "均线缠绕",
   "price_vs_ma": {
     "EMA5": {
       "position": "上方",
-      "pct": 2.7
+      "pct": 2.61
     },
     "EMA10": {
       "position": "上方",
-      "pct": 2.56
+      "pct": 3.11
     },
     "EMA20": {
       "position": "上方",
-      "pct": 1.48
+      "pct": 2.47
     },
     "EMA50": {
       "position": "下方",
-      "pct": -1.93
+      "pct": -0.7
     },
     "EMA60": {
       "position": "下方",
-      "pct": -2.75
+      "pct": -1.51
     },
     "EMA100": {
       "position": "下方",
-      "pct": -4.65
+      "pct": -3.41
     },
     "EMA200": {
       "position": "下方",
-      "pct": -4.95
+      "pct": -3.75
     }
   },
   "ema60": {
-    "price": 5.611,
-    "value": 5.7698,
-    "distance_pct": -2.75,
+    "price": 5.68,
+    "value": 5.7669,
+    "distance_pct": -1.51,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 5.611,
-    "value": 5.7698,
-    "distance_pct": -2.75,
+    "price": 5.68,
+    "value": 5.7669,
+    "distance_pct": -1.51,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": -0.0898,
-    "DEA": -0.1018,
-    "MACD_hist": 0.024,
-    "DIF_prev": -0.1103,
-    "DEA_prev": -0.1048,
-    "signal": "金叉",
+    "DIF": -0.0673,
+    "DEA": -0.0949,
+    "MACD_hist": 0.0553,
+    "DIF_prev": -0.0898,
+    "DEA_prev": -0.1018,
+    "signal": "DIF>DEA多头",
     "trend": [
-      {
-        "DIF": -0.099,
-        "DEA": -0.0999,
-        "hist": 0.0018
-      },
       {
         "DIF": -0.1055,
         "DEA": -0.101,
@@ -113,6 +108,11 @@
         "DIF": -0.0898,
         "DEA": -0.1018,
         "hist": 0.024
+      },
+      {
+        "DIF": -0.0673,
+        "DEA": -0.0949,
+        "hist": 0.0553
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 5.7582,
-    "ma20": 5.5,
-    "lower": 5.2418,
-    "current_price": 5.611,
-    "percent_b": 71.5,
-    "bandwidth": 9.39,
-    "dist_to_lower": 7.04,
-    "dist_to_upper": -2.56,
+    "upper": 5.7655,
+    "ma20": 5.521,
+    "lower": 5.2766,
+    "current_price": 5.68,
+    "percent_b": 82.5,
+    "bandwidth": 8.86,
+    "dist_to_lower": 7.65,
+    "dist_to_upper": -1.48,
     "position": "中轨上方",
     "series": {
       "dates": [
-        "2026-09-17",
         "2026-09-18",
         "2026-09-21",
         "2026-09-22",
@@ -194,10 +193,10 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "upper": [
-        6.3402,
         6.3417,
         6.3691,
         6.397,
@@ -256,10 +255,10 @@
         5.7685,
         5.7648,
         5.7493,
-        5.7582
+        5.7582,
+        5.7655
       ],
       "mid": [
-        6.2382,
         6.2391,
         6.2489,
         6.2577,
@@ -318,10 +317,10 @@
         5.5244,
         5.508,
         5.4958,
-        5.5
+        5.5,
+        5.521
       ],
       "lower": [
-        6.1363,
         6.1364,
         6.1288,
         6.1185,
@@ -380,10 +379,10 @@
         5.2803,
         5.2511,
         5.2423,
-        5.2418
+        5.2418,
+        5.2766
       ],
       "price": [
-        6.224,
         6.271,
         6.392,
         6.412,
@@ -442,7 +441,8 @@
         5.351,
         5.303,
         5.398,
-        5.611
+        5.611,
+        5.68
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": 4.55,
-    "10d": -1.53,
-    "20d": 1.52,
-    "50d": -11.96,
-    "100d": -9.51,
-    "200d": -1.73,
+    "5d": 4.84,
+    "10d": 2.4,
+    "20d": 8.01,
+    "50d": -11.43,
+    "100d": -7.05,
+    "200d": 0.98,
     "max_drawdown": -28.64
   },
   "support_resistance": {
@@ -481,27 +481,26 @@
       5.898,
       6.125
     ],
-    "current_price": 5.611
+    "current_price": 5.68
   },
   "trend_strength": {
     "direction": "上涨",
     "strength": "弱",
-    "deviation_pct": 2.02,
-    "slope_10d": 1.15,
+    "deviation_pct": 2.88,
+    "slope_10d": 3.52,
     "ma_period": 20,
-    "ma_value": 5.5
+    "ma_value": 5.521
   },
   "rsi_divergence": null,
   "signal_summary": {
-    "bull": 2,
-    "bear": 2,
-    "overall": "多空交织",
+    "bull": 1,
+    "bear": 0,
+    "overall": "偏多",
     "details": [
-      "MACD 金叉",
-      "均线空头排列"
+      "基金类资产无OHLC/量价数据，以净值RSI+均线趋势为主，信号项较少属正常"
     ]
   },
   "symbol": "000043",
   "asset_name": "嘉实美国成长股票(QDII)-人民币",
-  "ta_updated": "2026-12-20 12:55:41"
+  "ta_updated": "2026-12-21 12:55:44"
 }

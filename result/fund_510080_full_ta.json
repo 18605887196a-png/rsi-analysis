@@ -1,42 +1,42 @@
 {
   "data_type": "cn_fund",
   "is_fund": true,
-  "total_records": 1205,
+  "total_records": 1206,
   "date_range": {
     "start": "2022-01-04",
-    "end": "2026-12-18"
+    "end": "2026-12-21"
   },
-  "latest_price": 1.7328,
-  "cumulative_nav": 3.1079,
-  "analysis_price": 3.1079,
-  "latest_date": "2026-12-18",
+  "latest_price": 1.7315,
+  "cumulative_nav": 3.1066,
+  "analysis_price": 3.1066,
+  "latest_date": "2026-12-21",
   "data_quality": {
     "source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "latest_verified": true,
-    "expected_records": 5620,
-    "parsed_records": 1205,
+    "expected_records": 5621,
+    "parsed_records": 1206,
     "max_gap_days": 40,
     "analysis_start_override": "2022-01-01",
     "source_history_start": "2003-10-25",
-    "source_history_records": 5620
+    "source_history_records": 5621
   },
   "ema": {
-    "EMA5": 3.1103,
-    "EMA5_prev": 3.1115,
-    "EMA10": 3.1101,
-    "EMA10_prev": 3.1106,
-    "EMA20": 3.1099,
-    "EMA20_prev": 3.1101,
-    "EMA50": 3.113,
-    "EMA50_prev": 3.1132,
-    "EMA60": 3.1141,
-    "EMA60_prev": 3.1143,
-    "EMA100": 3.1167,
-    "EMA100_prev": 3.1168,
-    "EMA200": 3.1144,
-    "EMA200_prev": 3.1145
+    "EMA5": 3.1091,
+    "EMA5_prev": 3.1103,
+    "EMA10": 3.1095,
+    "EMA10_prev": 3.1101,
+    "EMA20": 3.1096,
+    "EMA20_prev": 3.1099,
+    "EMA50": 3.1128,
+    "EMA50_prev": 3.113,
+    "EMA60": 3.1138,
+    "EMA60_prev": 3.1141,
+    "EMA100": 3.1165,
+    "EMA100_prev": 3.1167,
+    "EMA200": 3.1143,
+    "EMA200_prev": 3.1144
   },
   "ma_alignment": "均线缠绕",
   "price_vs_ma": {
@@ -46,54 +46,49 @@
     },
     "EMA10": {
       "position": "下方",
-      "pct": -0.07
+      "pct": -0.09
     },
     "EMA20": {
       "position": "下方",
-      "pct": -0.06
+      "pct": -0.1
     },
     "EMA50": {
       "position": "下方",
-      "pct": -0.16
+      "pct": -0.2
     },
     "EMA60": {
       "position": "下方",
-      "pct": -0.2
+      "pct": -0.23
     },
     "EMA100": {
       "position": "下方",
-      "pct": -0.28
+      "pct": -0.32
     },
     "EMA200": {
       "position": "下方",
-      "pct": -0.21
+      "pct": -0.25
     }
   },
   "ema60": {
-    "price": 3.1079,
-    "value": 3.1141,
-    "distance_pct": -0.2,
+    "price": 3.1066,
+    "value": 3.1138,
+    "distance_pct": -0.23,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 3.1079,
-    "value": 3.1141,
-    "distance_pct": -0.2,
+    "price": 3.1066,
+    "value": 3.1138,
+    "distance_pct": -0.23,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": -0.0004,
-    "DEA": -0.0011,
-    "MACD_hist": 0.0013,
-    "DIF_prev": -0.0002,
-    "DEA_prev": -0.0012,
+    "DIF": -0.0006,
+    "DEA": -0.001,
+    "MACD_hist": 0.0007,
+    "DIF_prev": -0.0004,
+    "DEA_prev": -0.0011,
     "signal": "DIF>DEA多头",
     "trend": [
-      {
-        "DIF": -0.0009,
-        "DEA": -0.0021,
-        "hist": 0.0025
-      },
       {
         "DIF": -0.0005,
         "DEA": -0.0018,
@@ -113,6 +108,11 @@
         "DIF": -0.0004,
         "DEA": -0.0011,
         "hist": 0.0013
+      },
+      {
+        "DIF": -0.0006,
+        "DEA": -0.001,
+        "hist": 0.0007
       }
     ]
   },
@@ -127,15 +127,14 @@
     "upper": 3.1141,
     "ma20": 3.1081,
     "lower": 3.1021,
-    "current_price": 3.1079,
-    "percent_b": 48.3,
-    "bandwidth": 0.38,
-    "dist_to_lower": 0.19,
-    "dist_to_upper": -0.2,
+    "current_price": 3.1066,
+    "percent_b": 37.8,
+    "bandwidth": 0.39,
+    "dist_to_lower": 0.15,
+    "dist_to_upper": -0.24,
     "position": "中轨下方",
     "series": {
       "dates": [
-        "2026-09-18",
         "2026-09-21",
         "2026-09-22",
         "2026-09-23",
@@ -194,10 +193,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "upper": [
-        3.1336,
         3.1335,
         3.1334,
         3.1332,
@@ -256,10 +255,10 @@
         3.1132,
         3.1137,
         3.1141,
+        3.1141,
         3.1141
       ],
       "mid": [
-        3.1281,
         3.1279,
         3.1279,
         3.1277,
@@ -318,10 +317,10 @@
         3.1077,
         3.1079,
         3.1081,
+        3.1081,
         3.1081
       ],
       "lower": [
-        3.1226,
         3.1224,
         3.1223,
         3.1222,
@@ -380,10 +379,10 @@
         3.1021,
         3.1021,
         3.1021,
+        3.1021,
         3.1021
       ],
       "price": [
-        3.1255,
         3.1262,
         3.1273,
         3.1261,
@@ -442,7 +441,8 @@
         3.1132,
         3.1116,
         3.1112,
-        3.1079
+        3.1079,
+        3.1066
       ]
     }
   },
@@ -450,38 +450,40 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": -0.13,
-    "10d": 0.05,
-    "20d": 0.01,
-    "50d": -0.33,
-    "100d": -0.73,
-    "200d": -0.19,
+    "5d": -0.18,
+    "10d": -0.04,
+    "20d": -0.02,
+    "50d": -0.39,
+    "100d": -0.71,
+    "200d": -0.27,
     "max_drawdown": -1.09
   },
   "support_resistance": {
-    "swing_high": 3.1196,
+    "swing_high": 3.1191,
     "swing_low": 3.1028,
-    "range_pct": 0.54
+    "range_pct": 0.53
   },
   "fibonacci": {
-    "23.6%": 3.1068,
-    "38.2%": 3.1092,
-    "50.0%": 3.1112,
-    "61.8%": 3.1132,
-    "78.6%": 3.116
+    "23.6%": 3.1066,
+    "38.2%": 3.109,
+    "50.0%": 3.1109,
+    "61.8%": 3.1129,
+    "78.6%": 3.1156
   },
   "auto_sr": {
     "supports": [
       3.1028
     ],
-    "resistances": [],
-    "current_price": 3.1079
+    "resistances": [
+      3.1077
+    ],
+    "current_price": 3.1066
   },
   "trend_strength": {
     "direction": "横盘",
     "strength": "无",
-    "deviation_pct": -0.01,
-    "slope_10d": 0.0,
+    "deviation_pct": -0.05,
+    "slope_10d": -0.07,
     "ma_period": 20,
     "ma_value": 3.1081
   },
@@ -496,5 +498,5 @@
   },
   "symbol": "510080",
   "asset_name": "长盛全债指数增强债券A/B",
-  "ta_updated": "2026-12-20 13:14:48"
+  "ta_updated": "2026-12-21 13:14:55"
 }
