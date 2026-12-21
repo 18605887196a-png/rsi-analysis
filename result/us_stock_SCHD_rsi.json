@@ -3,26 +3,26 @@
   "asset_name": "Schwab U.S. Dividend Equity ETF",
   "data_type": "us_stock",
   "data_type_label": "美股",
-  "total_records": 3813,
+  "total_records": 3814,
   "date_range": {
     "start": "2011-10-20",
-    "end": "2026-12-18"
+    "end": "2026-12-21"
   },
   "fund_years": 15.2,
   "data_quality": {
     "data_source": "Yahoo Finance chart",
     "price_basis": "adjusted_close",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "latest_verified": null,
     "expected_records": null,
-    "parsed_records": 3813,
+    "parsed_records": 3814,
     "max_gap_days": null,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "price": 34.19,
     "display_nav": null,
     "cumulative_nav": null,
@@ -32,15 +32,10 @@
     "percentile": 22.5,
     "status": "弱势区",
     "suggestion": "可开始关注，等待更好入场点",
-    "daily_change": 1.48,
-    "rsi_updated": "2026-12-21 13:27:23"
+    "daily_change": 0.0,
+    "rsi_updated": "2026-12-21 23:57:30"
   },
   "recent_rsi": [
-    {
-      "date": "2026-12-01",
-      "rsi": 53.1,
-      "percentile": 39.2
-    },
     {
       "date": "2026-12-02",
       "rsi": 55.9,
@@ -89,7 +84,7 @@
     {
       "date": "2026-12-15",
       "rsi": 31.0,
-      "percentile": 1.9
+      "percentile": 2.0
     },
     {
       "date": "2026-12-16",
@@ -99,10 +94,15 @@
     {
       "date": "2026-12-17",
       "rsi": 40.7,
-      "percentile": 11.0
+      "percentile": 10.9
     },
     {
       "date": "2026-12-18",
+      "rsi": 46.9,
+      "percentile": 22.5
+    },
+    {
+      "date": "2026-12-21",
       "rsi": 46.9,
       "percentile": 22.5
     }
@@ -112,7 +112,7 @@
     "median": 56.5,
     "min": 16.4,
     "max": 89.3,
-    "total": 3799,
+    "total": 3800,
     "oversold_pct": 1.5,
     "overbought_pct": 8.9,
     "percentile_values": {
@@ -170,7 +170,7 @@
       },
       {
         "range": "45-50",
-        "count": 463,
+        "count": 464,
         "percent": 12.2
       },
       {
@@ -283,7 +283,7 @@
     {
       "date": "2024-12-18",
       "rsi": 22.4,
-      "price": 25.2324,
+      "price": 25.2323,
       "return_30d": 2.5,
       "return_60d": 3.5,
       "return_90d": -4.2
@@ -659,21 +659,21 @@
     }
   },
   "bollinger": {
-    "ma20": 34.5416,
-    "upper": 36.092,
-    "lower": 32.9911,
+    "ma20": 34.5674,
+    "upper": 36.0757,
+    "lower": 33.0591,
     "current_price": 34.19,
-    "percent_b": 38.7,
-    "bandwidth": 8.98,
-    "dist_to_lower": 3.63,
-    "dist_to_upper": -5.27,
+    "percent_b": 37.5,
+    "bandwidth": 8.73,
+    "dist_to_lower": 3.42,
+    "dist_to_upper": -5.23,
     "position": "中轨下方",
     "signal": "偏弱",
     "period": 20
   },
   "predict": {
-    "avg_gain": 0.1589,
-    "avg_loss": 0.1797,
+    "avg_gain": 0.1475,
+    "avg_loss": 0.1669,
     "targets": {
       "35": {
         "hist_count": 175,
@@ -681,29 +681,29 @@
         "safe_pct": 95.0,
         "scenarios": {
           "1": {
-            "price": 32.69,
-            "daily_drop": 4.38,
-            "total_drop": 4.4
-          },
-          "3": {
             "price": 32.8,
-            "daily_drop": 1.37,
+            "daily_drop": 4.07,
             "total_drop": 4.1
           },
-          "5": {
+          "3": {
             "price": 32.9,
-            "daily_drop": 0.76,
+            "daily_drop": 1.27,
             "total_drop": 3.8
           },
+          "5": {
+            "price": 33.0,
+            "daily_drop": 0.71,
+            "total_drop": 3.5
+          },
           "10": {
-            "price": 33.14,
-            "daily_drop": 0.31,
-            "total_drop": 3.1
+            "price": 33.21,
+            "daily_drop": 0.29,
+            "total_drop": 2.9
           },
           "20": {
-            "price": 33.51,
-            "daily_drop": 0.1,
-            "total_drop": 2.0
+            "price": 33.56,
+            "daily_drop": 0.09,
+            "total_drop": 1.8
           }
         }
       },
@@ -713,29 +713,29 @@
         "safe_pct": 98.0,
         "scenarios": {
           "1": {
-            "price": 31.71,
-            "daily_drop": 7.26,
-            "total_drop": 7.3
-          },
-          "3": {
             "price": 31.89,
-            "daily_drop": 2.3,
+            "daily_drop": 6.74,
             "total_drop": 6.7
           },
+          "3": {
+            "price": 32.05,
+            "daily_drop": 2.13,
+            "total_drop": 6.3
+          },
           "5": {
-            "price": 32.06,
-            "daily_drop": 1.28,
-            "total_drop": 6.2
+            "price": 32.21,
+            "daily_drop": 1.19,
+            "total_drop": 5.8
           },
           "10": {
-            "price": 32.45,
-            "daily_drop": 0.52,
-            "total_drop": 5.1
+            "price": 32.57,
+            "daily_drop": 0.48,
+            "total_drop": 4.7
           },
           "20": {
-            "price": 33.06,
-            "daily_drop": 0.17,
-            "total_drop": 3.3
+            "price": 33.14,
+            "daily_drop": 0.16,
+            "total_drop": 3.1
           }
         }
       },
@@ -745,29 +745,29 @@
         "safe_pct": 100.0,
         "scenarios": {
           "1": {
-            "price": 30.33,
-            "daily_drop": 11.29,
-            "total_drop": 11.3
-          },
-          "3": {
             "price": 30.61,
-            "daily_drop": 3.62,
+            "daily_drop": 10.48,
             "total_drop": 10.5
           },
-          "5": {
-            "price": 30.87,
-            "daily_drop": 2.02,
+          "3": {
+            "price": 30.86,
+            "daily_drop": 3.35,
             "total_drop": 9.7
           },
+          "5": {
+            "price": 31.11,
+            "daily_drop": 1.87,
+            "total_drop": 9.0
+          },
           "10": {
-            "price": 31.47,
-            "daily_drop": 0.82,
-            "total_drop": 7.9
+            "price": 31.67,
+            "daily_drop": 0.76,
+            "total_drop": 7.4
           },
           "20": {
-            "price": 32.43,
-            "daily_drop": 0.26,
-            "total_drop": 5.1
+            "price": 32.56,
+            "daily_drop": 0.24,
+            "total_drop": 4.8
           }
         }
       },
@@ -777,29 +777,29 @@
         "safe_pct": 100.0,
         "scenarios": {
           "1": {
-            "price": 29.2,
-            "daily_drop": 14.58,
-            "total_drop": 14.6
-          },
-          "3": {
             "price": 29.56,
-            "daily_drop": 4.74,
+            "daily_drop": 13.54,
             "total_drop": 13.5
           },
-          "5": {
-            "price": 29.9,
-            "daily_drop": 2.65,
+          "3": {
+            "price": 29.89,
+            "daily_drop": 4.38,
             "total_drop": 12.6
           },
+          "5": {
+            "price": 30.21,
+            "daily_drop": 2.45,
+            "total_drop": 11.7
+          },
           "10": {
-            "price": 30.67,
-            "daily_drop": 1.08,
-            "total_drop": 10.3
+            "price": 30.93,
+            "daily_drop": 1.0,
+            "total_drop": 9.5
           },
           "20": {
-            "price": 31.92,
-            "daily_drop": 0.34,
-            "total_drop": 6.6
+            "price": 32.08,
+            "daily_drop": 0.32,
+            "total_drop": 6.2
           }
         }
       },
@@ -809,29 +809,29 @@
         "safe_pct": 100.0,
         "scenarios": {
           "1": {
-            "price": 28.27,
-            "daily_drop": 17.33,
-            "total_drop": 17.3
-          },
-          "3": {
-            "price": 28.68,
-            "daily_drop": 5.69,
+            "price": 28.69,
+            "daily_drop": 16.09,
             "total_drop": 16.1
           },
+          "3": {
+            "price": 29.08,
+            "daily_drop": 5.26,
+            "total_drop": 15.0
+          },
           "5": {
-            "price": 29.09,
-            "daily_drop": 3.18,
-            "total_drop": 14.9
+            "price": 29.45,
+            "daily_drop": 2.94,
+            "total_drop": 13.9
           },
           "10": {
-            "price": 30.01,
-            "daily_drop": 1.3,
-            "total_drop": 12.2
+            "price": 30.31,
+            "daily_drop": 1.2,
+            "total_drop": 11.4
           },
           "20": {
-            "price": 31.48,
-            "daily_drop": 0.41,
-            "total_drop": 7.9
+            "price": 31.68,
+            "daily_drop": 0.38,
+            "total_drop": 7.3
           }
         }
       },
@@ -841,29 +841,29 @@
         "safe_pct": 100.0,
         "scenarios": {
           "1": {
-            "price": 24.82,
-            "daily_drop": 27.4,
-            "total_drop": 27.4
+            "price": 25.49,
+            "daily_drop": 25.44,
+            "total_drop": 25.4
           },
           "3": {
-            "price": 25.47,
-            "daily_drop": 9.35,
-            "total_drop": 25.5
-          },
-          "5": {
             "price": 26.09,
-            "daily_drop": 5.26,
+            "daily_drop": 8.62,
             "total_drop": 23.7
           },
+          "5": {
+            "price": 26.68,
+            "daily_drop": 4.84,
+            "total_drop": 22.0
+          },
           "10": {
-            "price": 27.54,
-            "daily_drop": 2.14,
-            "total_drop": 19.4
+            "price": 28.02,
+            "daily_drop": 1.97,
+            "total_drop": 18.0
           },
           "20": {
-            "price": 29.89,
-            "daily_drop": 0.67,
-            "total_drop": 12.6
+            "price": 30.2,
+            "daily_drop": 0.62,
+            "total_drop": 11.7
           }
         }
       }
@@ -908,12 +908,12 @@
       "win_rate": 66.7
     },
     "偏弱": {
-      "count": 11,
-      "avg_5d_return": 1.76,
-      "win_rate": 77.8
+      "count": 10,
+      "avg_5d_return": 2.1,
+      "win_rate": 88.9
     },
     "中性": {
-      "count": 12,
+      "count": 13,
       "avg_5d_return": -0.39,
       "win_rate": 63.6
     },
@@ -935,12 +935,12 @@
   },
   "weekly_rsi": {
     "value": 53.7,
-    "percentile": 27.9,
+    "percentile": 28.0,
     "zone": "偏强",
     "mean": 59.8,
     "min": 20.3,
     "max": 94.6,
-    "total_weeks": 778,
-    "as_of": "2026-12-18"
+    "total_weeks": 779,
+    "as_of": "2026-12-25"
   }
 }
