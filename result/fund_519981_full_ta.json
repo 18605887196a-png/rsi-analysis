@@ -1,48 +1,48 @@
 {
   "data_type": "cn_fund",
   "is_fund": true,
-  "total_records": 3732,
+  "total_records": 3733,
   "date_range": {
     "start": "2011-03-30",
-    "end": "2026-12-18"
+    "end": "2026-12-21"
   },
-  "latest_price": 2.488,
-  "cumulative_nav": 3.005,
-  "analysis_price": 3.005,
-  "latest_date": "2026-12-18",
+  "latest_price": 2.497,
+  "cumulative_nav": 3.014,
+  "analysis_price": 3.014,
+  "latest_date": "2026-12-21",
   "data_quality": {
     "source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "latest_verified": true,
-    "expected_records": 3732,
-    "parsed_records": 3732,
+    "expected_records": 3733,
+    "parsed_records": 3733,
     "max_gap_days": 12,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 2.9639,
-    "EMA5_prev": 2.9434,
-    "EMA10": 2.9643,
-    "EMA10_prev": 2.9553,
-    "EMA20": 2.9775,
-    "EMA20_prev": 2.9746,
-    "EMA50": 3.0108,
-    "EMA50_prev": 3.0111,
-    "EMA60": 3.0176,
-    "EMA60_prev": 3.018,
-    "EMA100": 3.027,
-    "EMA100_prev": 3.0275,
-    "EMA200": 2.9992,
-    "EMA200_prev": 2.9991
+    "EMA5": 2.9806,
+    "EMA5_prev": 2.9639,
+    "EMA10": 2.9734,
+    "EMA10_prev": 2.9643,
+    "EMA20": 2.981,
+    "EMA20_prev": 2.9775,
+    "EMA50": 3.011,
+    "EMA50_prev": 3.0108,
+    "EMA60": 3.0175,
+    "EMA60_prev": 3.0176,
+    "EMA100": 3.0268,
+    "EMA100_prev": 3.027,
+    "EMA200": 2.9993,
+    "EMA200_prev": 2.9992
   },
   "ma_alignment": "均线缠绕",
   "price_vs_ma": {
     "EMA5": {
       "position": "上方",
-      "pct": 1.39
+      "pct": 1.12
     },
     "EMA10": {
       "position": "上方",
@@ -50,50 +50,45 @@
     },
     "EMA20": {
       "position": "上方",
-      "pct": 0.92
+      "pct": 1.11
     },
     "EMA50": {
-      "position": "下方",
-      "pct": -0.19
+      "position": "上方",
+      "pct": 0.1
     },
     "EMA60": {
       "position": "下方",
-      "pct": -0.42
+      "pct": -0.12
     },
     "EMA100": {
       "position": "下方",
-      "pct": -0.73
+      "pct": -0.42
     },
     "EMA200": {
       "position": "上方",
-      "pct": 0.19
+      "pct": 0.49
     }
   },
   "ema60": {
-    "price": 3.005,
-    "value": 3.0176,
-    "distance_pct": -0.42,
+    "price": 3.014,
+    "value": 3.0175,
+    "distance_pct": -0.12,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 3.005,
-    "value": 3.0176,
-    "distance_pct": -0.42,
+    "price": 3.014,
+    "value": 3.0175,
+    "distance_pct": -0.12,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": -0.0188,
-    "DEA": -0.0201,
-    "MACD_hist": 0.0027,
-    "DIF_prev": -0.0242,
-    "DEA_prev": -0.0205,
-    "signal": "金叉",
+    "DIF": -0.0136,
+    "DEA": -0.0188,
+    "MACD_hist": 0.0104,
+    "DIF_prev": -0.0188,
+    "DEA_prev": -0.0201,
+    "signal": "DIF>DEA多头",
     "trend": [
-      {
-        "DIF": -0.0204,
-        "DEA": -0.0156,
-        "hist": -0.0095
-      },
       {
         "DIF": -0.0255,
         "DEA": -0.0176,
@@ -113,6 +108,11 @@
         "DIF": -0.0188,
         "DEA": -0.0201,
         "hist": 0.0027
+      },
+      {
+        "DIF": -0.0136,
+        "DEA": -0.0188,
+        "hist": 0.0104
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 3.056,
-    "ma20": 2.9777,
-    "lower": 2.8995,
-    "current_price": 3.005,
-    "percent_b": 67.4,
-    "bandwidth": 5.25,
-    "dist_to_lower": 3.64,
-    "dist_to_upper": -1.67,
+    "upper": 3.0597,
+    "ma20": 2.9806,
+    "lower": 2.9016,
+    "current_price": 3.014,
+    "percent_b": 71.1,
+    "bandwidth": 5.31,
+    "dist_to_lower": 3.87,
+    "dist_to_upper": -1.49,
     "position": "中轨上方",
     "series": {
       "dates": [
-        "2026-09-18",
         "2026-09-21",
         "2026-09-22",
         "2026-09-23",
@@ -194,10 +193,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "upper": [
-        3.1559,
         3.1533,
         3.1504,
         3.1479,
@@ -256,10 +255,10 @@
         3.0577,
         3.0575,
         3.058,
-        3.056
+        3.056,
+        3.0597
       ],
       "mid": [
-        3.1129,
         3.1115,
         3.1099,
         3.1079,
@@ -318,10 +317,10 @@
         2.9743,
         2.9707,
         2.972,
-        2.9777
+        2.9777,
+        2.9806
       ],
       "lower": [
-        3.0699,
         3.0696,
         3.0693,
         3.068,
@@ -380,10 +379,10 @@
         2.8908,
         2.884,
         2.8859,
-        2.8995
+        2.8995,
+        2.9016
       ],
       "price": [
-        3.077,
         3.106,
         3.103,
         3.093,
@@ -442,7 +441,8 @@
         2.894,
         2.918,
         2.972,
-        3.005
+        3.005,
+        3.014
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": 2.11,
-    "10d": -0.53,
-    "20d": 4.02,
-    "50d": -2.66,
-    "100d": -0.63,
-    "200d": 4.45,
+    "5d": 3.18,
+    "10d": 0.53,
+    "20d": 1.96,
+    "50d": -2.33,
+    "100d": -0.36,
+    "200d": 4.62,
     "max_drawdown": -19.42
   },
   "support_resistance": {
@@ -478,26 +478,26 @@
     "resistances": [
       3.034
     ],
-    "current_price": 3.005
+    "current_price": 3.014
   },
   "trend_strength": {
     "direction": "横盘",
     "strength": "无",
-    "deviation_pct": 0.92,
-    "slope_10d": 0.23,
+    "deviation_pct": 1.12,
+    "slope_10d": 0.17,
     "ma_period": 20,
-    "ma_value": 2.9777
+    "ma_value": 2.9806
   },
   "rsi_divergence": null,
   "signal_summary": {
-    "bull": 2,
+    "bull": 1,
     "bear": 0,
     "overall": "偏多",
     "details": [
-      "MACD 金叉"
+      "基金类资产无OHLC/量价数据，以净值RSI+均线趋势为主，信号项较少属正常"
     ]
   },
   "symbol": "519981",
   "asset_name": "长信标普100等权重指数(QDII)人民币份额",
-  "ta_updated": "2026-12-21 13:21:36"
+  "ta_updated": "2026-12-22 13:25:39"
 }
