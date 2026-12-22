@@ -1,99 +1,94 @@
 {
   "data_type": "us_stock",
   "is_fund": false,
-  "total_records": 3151,
+  "total_records": 3152,
   "date_range": {
     "start": "2014-06-12",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
-  "latest_price": 78.13,
+  "latest_price": 78.27,
   "cumulative_nav": null,
-  "analysis_price": 78.13,
-  "latest_date": "2026-12-21",
+  "analysis_price": 78.27,
+  "latest_date": "2026-12-22",
   "data_quality": {
     "source": "Yahoo Finance chart",
     "price_basis": "adjusted_close",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "latest_verified": null,
     "expected_records": null,
-    "parsed_records": 3151,
+    "parsed_records": 3152,
     "max_gap_days": null,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 77.4403,
-    "EMA5_prev": 77.0954,
-    "EMA10": 77.5905,
-    "EMA10_prev": 77.4706,
-    "EMA20": 78.1103,
-    "EMA20_prev": 78.1082,
-    "EMA50": 78.4193,
-    "EMA50_prev": 78.4311,
-    "EMA60": 78.3422,
-    "EMA60_prev": 78.3494,
-    "EMA100": 77.7431,
-    "EMA100_prev": 77.7352,
-    "EMA200": 75.6058,
-    "EMA200_prev": 75.5805
+    "EMA5": 77.7169,
+    "EMA5_prev": 77.4403,
+    "EMA10": 77.714,
+    "EMA10_prev": 77.5905,
+    "EMA20": 78.1255,
+    "EMA20_prev": 78.1103,
+    "EMA50": 78.4135,
+    "EMA50_prev": 78.4193,
+    "EMA60": 78.3399,
+    "EMA60_prev": 78.3422,
+    "EMA100": 77.7535,
+    "EMA100_prev": 77.7431,
+    "EMA200": 75.6324,
+    "EMA200_prev": 75.6058
   },
   "ma_alignment": "均线缠绕",
   "price_vs_ma": {
     "EMA5": {
       "position": "上方",
-      "pct": 0.89
+      "pct": 0.71
     },
     "EMA10": {
       "position": "上方",
-      "pct": 0.7
+      "pct": 0.72
     },
     "EMA20": {
       "position": "上方",
-      "pct": 0.03
+      "pct": 0.18
     },
     "EMA50": {
       "position": "下方",
-      "pct": -0.37
+      "pct": -0.18
     },
     "EMA60": {
       "position": "下方",
-      "pct": -0.27
+      "pct": -0.09
     },
     "EMA100": {
       "position": "上方",
-      "pct": 0.5
+      "pct": 0.66
     },
     "EMA200": {
       "position": "上方",
-      "pct": 3.34
+      "pct": 3.49
     }
   },
   "ema60": {
-    "price": 78.13,
-    "value": 78.3422,
-    "distance_pct": -0.27,
+    "price": 78.27,
+    "value": 78.3399,
+    "distance_pct": -0.09,
     "price_source": "close"
   },
   "ma60": {
-    "price": 78.13,
-    "value": 78.3422,
-    "distance_pct": -0.27,
+    "price": 78.27,
+    "value": 78.3399,
+    "distance_pct": -0.09,
     "price_source": "close"
   },
   "macd": {
-    "DIF": -0.581,
-    "DEA": -0.4686,
-    "MACD_hist": -0.2248,
-    "DIF_prev": -0.6703,
-    "DEA_prev": -0.4405,
+    "DIF": -0.4933,
+    "DEA": -0.4736,
+    "MACD_hist": -0.0394,
+    "DIF_prev": -0.581,
+    "DEA_prev": -0.4686,
     "signal": "DIF<DEA空头",
     "trend": [
-      {
-        "DIF": -0.6044,
-        "DEA": -0.1776,
-        "hist": -0.8537
-      },
       {
         "DIF": -0.7463,
         "DEA": -0.2913,
@@ -113,59 +108,63 @@
         "DIF": -0.581,
         "DEA": -0.4686,
         "hist": -0.2248
+      },
+      {
+        "DIF": -0.4933,
+        "DEA": -0.4736,
+        "hist": -0.0394
       }
     ]
   },
   "kdj": {
-    "K": 44.04,
-    "D": 32.6,
-    "J": 66.93,
-    "K_prev": 33.81,
-    "D_prev": 26.88,
+    "K": 55.06,
+    "D": 40.09,
+    "J": 85.02,
+    "K_prev": 44.04,
+    "D_prev": 32.6,
     "signal": "K>D",
-    "zone": "正常"
+    "zone": "超买区"
   },
   "stoch": {
-    "SlowK": 48.65,
-    "SlowD": 32.74,
+    "SlowK": 56.82,
+    "SlowD": 46.36,
     "zone": "正常"
   },
   "atr": {
-    "value": 1.0343,
-    "pct_of_price": 1.32
+    "value": 0.9919,
+    "pct_of_price": 1.27
   },
   "cci": {
-    "value": -7.97,
+    "value": 11.07,
     "zone": "正常"
   },
   "williams_r": {
-    "value": -42.56,
+    "value": -39.94,
     "zone": "正常"
   },
   "adx": {
-    "value": 21.45,
-    "plus_di": 25.53,
-    "minus_di": 30.81,
+    "value": 20.35,
+    "plus_di": 26.48,
+    "minus_di": 29.83,
     "trend_strength": "弱趋势",
     "direction": "空头"
   },
   "mfi": {
-    "value": 26.76,
+    "value": 33.51,
     "zone": "偏低"
   },
   "bollinger": {
-    "upper": 81.1329,
-    "ma20": 78.3884,
-    "lower": 75.6439,
-    "current_price": 78.13,
-    "percent_b": 45.3,
-    "bandwidth": 7.0,
-    "dist_to_lower": 3.29,
-    "dist_to_upper": -3.7,
+    "upper": 81.1414,
+    "ma20": 78.4023,
+    "lower": 75.6632,
+    "current_price": 78.27,
+    "percent_b": 47.6,
+    "bandwidth": 6.99,
+    "dist_to_lower": 3.45,
+    "dist_to_upper": -3.54,
     "position": "中轨下方",
     "series": {
       "dates": [
-        "2026-09-28",
         "2026-09-29",
         "2026-09-30",
         "2026-10-01",
@@ -224,10 +223,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "upper": [
-        78.755,
         78.6657,
         78.6339,
         78.484,
@@ -286,10 +285,10 @@
         81.2032,
         81.1535,
         81.1555,
-        81.1329
+        81.1329,
+        81.1414
       ],
       "mid": [
-        76.9953,
         76.8651,
         76.7106,
         76.5447,
@@ -348,10 +347,10 @@
         78.4157,
         78.312,
         78.3184,
-        78.3884
+        78.3884,
+        78.4023
       ],
       "lower": [
-        75.2356,
         75.0645,
         74.7872,
         74.6055,
@@ -410,10 +409,10 @@
         75.6283,
         75.4705,
         75.4812,
-        75.6439
+        75.6439,
+        75.6632
       ],
       "price": [
-        75.6675,
         75.4888,
         74.873,
         74.9227,
@@ -472,37 +471,38 @@
         75.72,
         76.96,
         77.89,
-        78.13
+        78.13,
+        78.27
       ]
     }
   },
   "obv": {
-    "value": 199806300,
-    "ma5": 195410640,
-    "ma10": 196846400,
+    "value": 201456870,
+    "ma5": 197586834,
+    "ma10": 196771287,
     "trend": "资金流入"
   },
   "volume": {
-    "current": 2010500,
-    "ma5": 2484340,
-    "ma10": 2280660,
-    "ma20": 2048205,
-    "ratio": 0.81
+    "current": 1650570,
+    "ma5": 2176194,
+    "ma10": 2251307,
+    "ma20": 2002664,
+    "ratio": 0.76
   },
   "volume_price": {
-    "price_change_20d": 0.18,
-    "volume_change_20d": 25.6,
-    "vol_ratio_5vs20": 1.21,
+    "price_change_20d": -0.5,
+    "volume_change_20d": 28.35,
+    "vol_ratio_5vs20": 1.09,
     "pattern": "放量横盘 (多空争夺)",
     "signal": "neutral"
   },
   "change_stats": {
-    "5d": 1.98,
-    "10d": -1.45,
-    "20d": 1.82,
-    "50d": 1.78,
-    "100d": 1.06,
-    "200d": 11.34,
+    "5d": 3.71,
+    "10d": -1.57,
+    "20d": 0.36,
+    "50d": 1.31,
+    "100d": 1.53,
+    "200d": 11.23,
     "max_drawdown": -35.1
   },
   "support_resistance": {
@@ -519,32 +519,33 @@
   },
   "auto_sr": {
     "supports": [
-      74.873,
+      75.47,
       77.9517
     ],
     "resistances": [
       79.7394
     ],
-    "current_price": 78.13
+    "current_price": 78.27
   },
   "trend_strength": {
     "direction": "下跌",
     "strength": "无",
-    "deviation_pct": -0.33,
-    "slope_10d": -1.75,
+    "deviation_pct": -0.17,
+    "slope_10d": -1.44,
     "ma_period": 20,
-    "ma_value": 78.3884
+    "ma_value": 78.4023
   },
   "rsi_divergence": null,
   "signal_summary": {
     "bull": 2,
-    "bear": 1,
-    "overall": "偏多",
+    "bear": 2,
+    "overall": "多空交织",
     "details": [
-      "MACD绿柱收敛(空头动能衰减)"
+      "MACD绿柱收敛(空头动能衰减)",
+      "KDJ 超买区"
     ]
   },
   "symbol": "DGRO",
   "asset_name": "iShares Core Dividend Growth ETF",
-  "ta_updated": "2026-12-22 13:29:58"
+  "ta_updated": "2026-12-22 23:55:34"
 }
