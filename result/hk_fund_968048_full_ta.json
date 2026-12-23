@@ -1,99 +1,94 @@
 {
   "data_type": "hk_fund",
   "is_fund": true,
-  "total_records": 1838,
+  "total_records": 1839,
   "date_range": {
     "start": "2019-03-01",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
-  "latest_price": 17.73,
-  "cumulative_nav": 17.73,
-  "analysis_price": 17.73,
-  "latest_date": "2026-12-21",
+  "latest_price": 17.52,
+  "cumulative_nav": 17.52,
+  "analysis_price": 17.52,
+  "latest_date": "2026-12-22",
   "data_quality": {
     "source": "Sina fund NAV",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "latest_verified": null,
     "expected_records": null,
-    "parsed_records": 1838,
+    "parsed_records": 1839,
     "max_gap_days": null,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 17.459,
-    "EMA5_prev": 17.3235,
-    "EMA10": 17.4556,
-    "EMA10_prev": 17.3946,
-    "EMA20": 17.56,
-    "EMA20_prev": 17.5421,
-    "EMA50": 18.0287,
-    "EMA50_prev": 18.0409,
-    "EMA60": 18.1612,
-    "EMA60_prev": 18.1758,
-    "EMA100": 18.4818,
-    "EMA100_prev": 18.4969,
-    "EMA200": 18.4343,
-    "EMA200_prev": 18.4414
+    "EMA5": 17.4793,
+    "EMA5_prev": 17.459,
+    "EMA10": 17.4673,
+    "EMA10_prev": 17.4556,
+    "EMA20": 17.5562,
+    "EMA20_prev": 17.56,
+    "EMA50": 18.0088,
+    "EMA50_prev": 18.0287,
+    "EMA60": 18.1401,
+    "EMA60_prev": 18.1612,
+    "EMA100": 18.4627,
+    "EMA100_prev": 18.4818,
+    "EMA200": 18.4252,
+    "EMA200_prev": 18.4343
   },
   "ma_alignment": "均线缠绕",
   "price_vs_ma": {
     "EMA5": {
       "position": "上方",
-      "pct": 1.55
+      "pct": 0.23
     },
     "EMA10": {
       "position": "上方",
-      "pct": 1.57
+      "pct": 0.3
     },
     "EMA20": {
-      "position": "上方",
-      "pct": 0.97
+      "position": "下方",
+      "pct": -0.21
     },
     "EMA50": {
       "position": "下方",
-      "pct": -1.66
+      "pct": -2.71
     },
     "EMA60": {
       "position": "下方",
-      "pct": -2.37
+      "pct": -3.42
     },
     "EMA100": {
       "position": "下方",
-      "pct": -4.07
+      "pct": -5.11
     },
     "EMA200": {
       "position": "下方",
-      "pct": -3.82
+      "pct": -4.91
     }
   },
   "ema60": {
-    "price": 17.73,
-    "value": 18.1612,
-    "distance_pct": -2.37,
+    "price": 17.52,
+    "value": 18.1401,
+    "distance_pct": -3.42,
     "price_source": "nav_for_rsi"
   },
   "ma60": {
-    "price": 17.73,
-    "value": 18.1612,
-    "distance_pct": -2.37,
+    "price": 17.52,
+    "value": 18.1401,
+    "distance_pct": -3.42,
     "price_source": "nav_for_rsi"
   },
   "macd": {
-    "DIF": -0.1772,
-    "DEA": -0.214,
-    "MACD_hist": 0.0737,
-    "DIF_prev": -0.2177,
-    "DEA_prev": -0.2232,
+    "DIF": -0.1601,
+    "DEA": -0.2032,
+    "MACD_hist": 0.0862,
+    "DIF_prev": -0.1772,
+    "DEA_prev": -0.214,
     "signal": "DIF>DEA多头",
     "trend": [
-      {
-        "DIF": -0.2276,
-        "DEA": -0.2155,
-        "hist": -0.0241
-      },
       {
         "DIF": -0.2455,
         "DEA": -0.2215,
@@ -113,6 +108,11 @@
         "DIF": -0.1772,
         "DEA": -0.214,
         "hist": 0.0737
+      },
+      {
+        "DIF": -0.1601,
+        "DEA": -0.2032,
+        "hist": 0.0862
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 18.2006,
-    "ma20": 17.525,
-    "lower": 16.8494,
-    "current_price": 17.73,
-    "percent_b": 65.2,
-    "bandwidth": 7.71,
-    "dist_to_lower": 5.23,
-    "dist_to_upper": -2.59,
-    "position": "中轨上方",
+    "upper": 18.2043,
+    "ma20": 17.5315,
+    "lower": 16.8587,
+    "current_price": 17.52,
+    "percent_b": 49.1,
+    "bandwidth": 7.68,
+    "dist_to_lower": 3.92,
+    "dist_to_upper": -3.76,
+    "position": "中轨下方",
     "series": {
       "dates": [
-        "2026-09-17",
         "2026-09-18",
         "2026-09-21",
         "2026-09-22",
@@ -194,10 +193,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "upper": [
-        20.5043,
         20.5008,
         20.5012,
         20.5192,
@@ -256,10 +255,10 @@
         18.2322,
         18.2209,
         18.2064,
-        18.2006
+        18.2006,
+        18.2043
       ],
       "mid": [
-        20.043,
         20.0275,
         20.0385,
         20.054,
@@ -318,10 +317,10 @@
         17.469,
         17.4565,
         17.4825,
-        17.525
+        17.525,
+        17.5315
       ],
       "lower": [
-        19.5817,
         19.5542,
         19.5758,
         19.5888,
@@ -380,10 +379,10 @@
         16.7058,
         16.6921,
         16.7586,
-        16.8494
+        16.8494,
+        16.8587
       ],
       "price": [
-        19.66,
         19.79,
         20.03,
         20.22,
@@ -442,7 +441,8 @@
         17.07,
         17.32,
         17.44,
-        17.73
+        17.73,
+        17.52
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": 2.25,
-    "10d": 0.51,
-    "20d": 5.04,
-    "50d": -9.12,
-    "100d": -9.03,
-    "200d": -4.11,
+    "5d": 3.12,
+    "10d": -1.24,
+    "20d": 0.75,
+    "50d": -10.29,
+    "100d": -11.02,
+    "200d": -5.5,
     "max_drawdown": -32.65
   },
   "support_resistance": {
@@ -472,23 +472,22 @@
   },
   "auto_sr": {
     "supports": [
-      16.88,
-      17.64
+      16.88
     ],
     "resistances": [
       18.1,
       18.74,
       20.27
     ],
-    "current_price": 17.73
+    "current_price": 17.52
   },
   "trend_strength": {
-    "direction": "横盘",
+    "direction": "下跌",
     "strength": "无",
-    "deviation_pct": 1.17,
-    "slope_10d": -0.06,
+    "deviation_pct": -0.07,
+    "slope_10d": -1.07,
     "ma_period": 20,
-    "ma_value": 17.525
+    "ma_value": 17.5315
   },
   "rsi_divergence": null,
   "signal_summary": {
@@ -501,5 +500,5 @@
   },
   "symbol": "968048",
   "asset_name": "摩根亚洲股息人民币累计",
-  "ta_updated": "2026-12-22 13:35:41"
+  "ta_updated": "2026-12-23 13:30:26"
 }

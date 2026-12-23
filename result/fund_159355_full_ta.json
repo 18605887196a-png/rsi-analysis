@@ -1,99 +1,94 @@
 {
   "data_type": "cn_fund",
   "is_fund": true,
-  "total_records": 502,
+  "total_records": 503,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-12-22"
+    "end": "2026-12-23"
   },
-  "latest_price": 1.1011,
-  "cumulative_nav": 1.1618,
-  "analysis_price": 1.1618,
-  "latest_date": "2026-12-22",
+  "latest_price": 1.1086,
+  "cumulative_nav": 1.1693,
+  "analysis_price": 1.1693,
+  "latest_date": "2026-12-23",
   "data_quality": {
     "source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "latest_verified": true,
-    "expected_records": 502,
-    "parsed_records": 502,
+    "expected_records": 503,
+    "parsed_records": 503,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 1.16,
-    "EMA5_prev": 1.1592,
-    "EMA10": 1.1601,
-    "EMA10_prev": 1.1597,
-    "EMA20": 1.1574,
-    "EMA20_prev": 1.1569,
-    "EMA50": 1.1429,
-    "EMA50_prev": 1.1421,
-    "EMA60": 1.1382,
-    "EMA60_prev": 1.1374,
-    "EMA100": 1.1236,
-    "EMA100_prev": 1.1229,
-    "EMA200": 1.1035,
-    "EMA200_prev": 1.1029
+    "EMA5": 1.1631,
+    "EMA5_prev": 1.16,
+    "EMA10": 1.1618,
+    "EMA10_prev": 1.1601,
+    "EMA20": 1.1585,
+    "EMA20_prev": 1.1574,
+    "EMA50": 1.144,
+    "EMA50_prev": 1.1429,
+    "EMA60": 1.1393,
+    "EMA60_prev": 1.1382,
+    "EMA100": 1.1245,
+    "EMA100_prev": 1.1236,
+    "EMA200": 1.1041,
+    "EMA200_prev": 1.1035
   },
-  "ma_alignment": "均线缠绕",
+  "ma_alignment": "多头排列",
   "price_vs_ma": {
     "EMA5": {
       "position": "上方",
-      "pct": 0.16
+      "pct": 0.53
     },
     "EMA10": {
       "position": "上方",
-      "pct": 0.15
+      "pct": 0.65
     },
     "EMA20": {
       "position": "上方",
-      "pct": 0.38
+      "pct": 0.93
     },
     "EMA50": {
       "position": "上方",
-      "pct": 1.65
+      "pct": 2.21
     },
     "EMA60": {
       "position": "上方",
-      "pct": 2.07
+      "pct": 2.63
     },
     "EMA100": {
       "position": "上方",
-      "pct": 3.4
+      "pct": 3.98
     },
     "EMA200": {
       "position": "上方",
-      "pct": 5.28
+      "pct": 5.91
     }
   },
   "ema60": {
-    "price": 1.1618,
-    "value": 1.1382,
-    "distance_pct": 2.07,
+    "price": 1.1693,
+    "value": 1.1393,
+    "distance_pct": 2.63,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 1.1618,
-    "value": 1.1382,
-    "distance_pct": 2.07,
+    "price": 1.1693,
+    "value": 1.1393,
+    "distance_pct": 2.63,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": 0.0049,
-    "DEA": 0.0063,
-    "MACD_hist": -0.0027,
-    "DIF_prev": 0.0051,
-    "DEA_prev": 0.0066,
+    "DIF": 0.0053,
+    "DEA": 0.0061,
+    "MACD_hist": -0.0016,
+    "DIF_prev": 0.0049,
+    "DEA_prev": 0.0063,
     "signal": "DIF<DEA空头",
     "trend": [
-      {
-        "DIF": 0.0074,
-        "DEA": 0.0074,
-        "hist": 0.0
-      },
       {
         "DIF": 0.0065,
         "DEA": 0.0072,
@@ -113,6 +108,11 @@
         "DIF": 0.0049,
         "DEA": 0.0063,
         "hist": -0.0027
+      },
+      {
+        "DIF": 0.0053,
+        "DEA": 0.0061,
+        "hist": -0.0016
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 1.1716,
-    "ma20": 1.1574,
-    "lower": 1.1432,
-    "current_price": 1.1618,
-    "percent_b": 65.5,
-    "bandwidth": 2.45,
-    "dist_to_lower": 1.62,
-    "dist_to_upper": -0.83,
+    "upper": 1.1732,
+    "ma20": 1.1581,
+    "lower": 1.1431,
+    "current_price": 1.1693,
+    "percent_b": 87.2,
+    "bandwidth": 2.59,
+    "dist_to_lower": 2.29,
+    "dist_to_upper": -0.33,
     "position": "中轨上方",
     "series": {
       "dates": [
-        "2026-09-22",
         "2026-09-23",
         "2026-09-24",
         "2026-09-28",
@@ -194,10 +193,10 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "upper": [
-        1.103,
         1.1034,
         1.1038,
         1.104,
@@ -256,10 +255,10 @@
         1.1732,
         1.1715,
         1.1712,
-        1.1716
+        1.1716,
+        1.1732
       ],
       "mid": [
-        1.0909,
         1.0902,
         1.0899,
         1.0897,
@@ -318,10 +317,10 @@
         1.158,
         1.1575,
         1.1571,
-        1.1574
+        1.1574,
+        1.1581
       ],
       "lower": [
-        1.0787,
         1.0771,
         1.0761,
         1.0755,
@@ -380,10 +379,10 @@
         1.1427,
         1.1434,
         1.1431,
-        1.1432
+        1.1432,
+        1.1431
       ],
       "price": [
-        1.0824,
         1.0792,
         1.0794,
         1.0808,
@@ -442,7 +441,8 @@
         1.1561,
         1.161,
         1.1539,
-        1.1618
+        1.1618,
+        1.1693
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": -0.99,
-    "10d": 0.03,
-    "20d": 0.48,
-    "50d": 4.05,
-    "100d": 6.97,
-    "200d": 5.24,
+    "5d": 0.48,
+    "10d": 1.15,
+    "20d": 1.26,
+    "50d": 3.74,
+    "100d": 7.16,
+    "200d": 5.11,
     "max_drawdown": -12.31
   },
   "support_resistance": {
@@ -475,29 +475,27 @@
       1.0988,
       1.1463
     ],
-    "resistances": [
-      1.1633
-    ],
-    "current_price": 1.1618
+    "resistances": [],
+    "current_price": 1.1693
   },
   "trend_strength": {
     "direction": "上涨",
     "strength": "无",
-    "deviation_pct": 0.38,
-    "slope_10d": 0.5,
+    "deviation_pct": 0.96,
+    "slope_10d": 0.97,
     "ma_period": 20,
-    "ma_value": 1.1574
+    "ma_value": 1.1581
   },
   "rsi_divergence": null,
   "signal_summary": {
-    "bull": 0,
+    "bull": 2,
     "bear": 1,
-    "overall": "偏空",
+    "overall": "偏多",
     "details": [
-      "基金类资产无OHLC/量价数据，以净值RSI+均线趋势为主，信号项较少属正常"
+      "均线多头排列"
     ]
   },
   "symbol": "159355",
   "asset_name": "华宝中证800红利低波动ETF",
-  "ta_updated": "2026-12-22 13:09:32"
+  "ta_updated": "2026-12-23 13:07:40"
 }
