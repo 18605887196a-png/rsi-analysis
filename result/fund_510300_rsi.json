@@ -3,55 +3,43 @@
   "asset_name": "华泰柏瑞沪深300ETF",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 3558,
+  "total_records": 3560,
   "date_range": {
     "start": "2012-05-04",
-    "end": "2026-12-22"
+    "end": "2026-12-24"
   },
   "fund_years": 14.6,
   "data_quality": {
-    "data_source": "Eastmoney pingzhongdata",
+    "data_source": "Eastmoney pingzhongdata + F10 tail",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-24",
     "latest_verified": true,
-    "expected_records": 3558,
-    "parsed_records": 3558,
+    "expected_records": 3560,
+    "parsed_records": 3560,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-22",
-    "price": 1.8231,
-    "display_nav": 4.0348,
-    "cumulative_nav": 1.8231,
-    "display_daily_change": -0.64,
-    "rsi": 39.8,
-    "rsi_7": 31.6,
-    "percentile": 17.7,
+    "date": "2026-12-24",
+    "price": 1.8129,
+    "display_nav": 4.0073,
+    "cumulative_nav": 1.8129,
+    "display_daily_change": 0.0,
+    "rsi": 36.2,
+    "rsi_7": 24.6,
+    "percentile": 11.0,
     "status": "弱势区",
     "suggestion": "可开始关注，等待更好入场点",
-    "daily_change": -0.64,
-    "rsi_updated": "2026-12-23 13:14:55"
+    "daily_change": 0.0,
+    "rsi_updated": "2026-12-24 13:17:06"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-03",
-      "rsi": 50.6,
-      "percentile": 48.6
-    },
-    {
-      "date": "2026-12-04",
-      "rsi": 44.8,
-      "percentile": 31.5,
-      "daily_change": -1.1
-    },
-    {
       "date": "2026-12-07",
       "rsi": 43.6,
-      "percentile": 28.5,
-      "daily_change": -0.24
+      "percentile": 28.5
     },
     {
       "date": "2026-12-08",
@@ -68,7 +56,7 @@
     {
       "date": "2026-12-10",
       "rsi": 47.1,
-      "percentile": 38.3,
+      "percentile": 38.4,
       "daily_change": 0.44
     },
     {
@@ -86,7 +74,7 @@
     {
       "date": "2026-12-15",
       "rsi": 44.3,
-      "percentile": 30.2,
+      "percentile": 30.3,
       "daily_change": -0.14
     },
     {
@@ -110,7 +98,7 @@
     {
       "date": "2026-12-21",
       "rsi": 44.4,
-      "percentile": 30.4,
+      "percentile": 30.5,
       "daily_change": -0.07
     },
     {
@@ -118,6 +106,18 @@
       "rsi": 39.8,
       "percentile": 17.7,
       "daily_change": -0.64
+    },
+    {
+      "date": "2026-12-23",
+      "rsi": 36.2,
+      "percentile": 11.0,
+      "daily_change": -0.56
+    },
+    {
+      "date": "2026-12-24",
+      "rsi": 36.2,
+      "percentile": 11.0,
+      "daily_change": 0.0
     }
   ],
   "stats": {
@@ -125,31 +125,31 @@
     "median": 51.0,
     "min": 17.4,
     "max": 93.6,
-    "total": 3544,
+    "total": 3546,
     "oversold_pct": 3.4,
     "overbought_pct": 8.2,
     "percentile_values": {
       "5": 31.7,
       "10": 35.7,
       "15": 38.4,
-      "20": 40.9,
+      "20": 40.8,
       "25": 42.6,
-      "30": 44.3,
-      "35": 46.0,
-      "40": 47.7,
+      "30": 44.2,
+      "35": 45.9,
+      "40": 47.6,
       "45": 49.4,
       "50": 51.0,
       "55": 52.8,
-      "60": 54.5,
+      "60": 54.4,
       "65": 56.1,
       "70": 58.1,
       "75": 60.2,
       "80": 62.2,
       "85": 65.1,
-      "90": 68.6,
+      "90": 68.5,
       "95": 73.8
     },
-    "current_percentile": 17.7,
+    "current_percentile": 11.0,
     "distribution": [
       {
         "range": "15-20",
@@ -173,8 +173,8 @@
       },
       {
         "range": "35-40",
-        "count": 324,
-        "percent": 9.1
+        "count": 326,
+        "percent": 9.2
       },
       {
         "range": "40-45",
@@ -209,7 +209,7 @@
       {
         "range": "70-75",
         "count": 140,
-        "percent": 4.0
+        "percent": 3.9
       },
       {
         "range": "75-80",
@@ -319,8 +319,8 @@
     "oversold": {
       "40": {
         "30": {
-          "signals": 141,
-          "win_rate": 52.5,
+          "signals": 142,
+          "win_rate": 52.1,
           "avg_profit": 0.3,
           "max_profit": 35.0,
           "max_loss": -16.0,
@@ -677,14 +677,14 @@
     }
   },
   "bollinger": {
-    "ma20": 1.8408,
-    "upper": 1.8805,
-    "lower": 1.8011,
-    "current_price": 1.8231,
-    "percent_b": 27.8,
-    "bandwidth": 4.31,
-    "dist_to_lower": 1.22,
-    "dist_to_upper": -3.05,
+    "ma20": 1.842,
+    "upper": 1.877,
+    "lower": 1.8071,
+    "current_price": 1.8129,
+    "percent_b": 8.3,
+    "bandwidth": 3.8,
+    "dist_to_lower": 0.32,
+    "dist_to_upper": -3.41,
     "position": "中轨下方",
     "signal": "偏弱",
     "period": 20
@@ -692,17 +692,17 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 31.6,
-      "percentile": 13.1,
-      "zone": "偏弱",
+      "value": 24.6,
+      "percentile": 5.8,
+      "zone": "极度超卖",
       "mean": 51.8,
       "min": 7.3,
       "max": 98.2
     },
     "RSI_14": {
       "period": 14,
-      "value": 39.8,
-      "percentile": 17.7,
+      "value": 36.2,
+      "percentile": 11.0,
       "zone": "偏弱",
       "mean": 51.6,
       "min": 17.4,
@@ -710,8 +710,8 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 40.3,
-      "percentile": 10.7,
+      "value": 38.8,
+      "percentile": 7.7,
       "zone": "偏弱",
       "mean": 51.5,
       "min": 28.2,
@@ -721,7 +721,7 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 39.8,
+    "current_rsi": 36.2,
     "极度超卖": {
       "count": 7,
       "avg_5d_return": -1.32,
@@ -738,20 +738,20 @@
       "win_rate": 30.8
     },
     "偏弱": {
-      "count": 18,
-      "avg_5d_return": -0.96,
-      "win_rate": 14.3
+      "count": 20,
+      "avg_5d_return": -0.97,
+      "win_rate": 13.3
     },
     "中性": {
-      "count": 10,
-      "avg_5d_return": -1.48,
+      "count": 8,
+      "avg_5d_return": -0.93,
       "win_rate": 0.0
     }
   },
   "weekly_rsi": {
-    "value": 30.6,
-    "percentile": 3.8,
-    "zone": "偏弱",
+    "value": 29.7,
+    "percentile": 3.4,
+    "zone": "超卖",
     "mean": 52.5,
     "min": 20.7,
     "max": 92.1,

@@ -3,49 +3,43 @@
   "asset_name": "国泰上证科创板100ETF",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 796,
+  "total_records": 797,
   "date_range": {
     "start": "2023-09-06",
-    "end": "2026-12-23"
+    "end": "2026-12-24"
   },
   "fund_years": 3.3,
   "data_quality": {
     "data_source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "latest_verified": true,
-    "expected_records": 796,
-    "parsed_records": 796,
+    "expected_records": 797,
+    "parsed_records": 797,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-23",
-    "price": 1.2718,
-    "display_nav": 0.6359,
-    "cumulative_nav": 1.2718,
-    "display_daily_change": -3.45,
-    "rsi": 41.5,
-    "rsi_7": 32.1,
-    "percentile": 21.6,
+    "date": "2026-12-24",
+    "price": 1.2956,
+    "display_nav": 0.6478,
+    "cumulative_nav": 1.2956,
+    "display_daily_change": 1.87,
+    "rsi": 44.6,
+    "rsi_7": 40.2,
+    "percentile": 30.7,
     "status": "弱势区",
     "suggestion": "可开始关注，等待更好入场点",
-    "daily_change": -3.45,
-    "rsi_updated": "2026-12-23 13:24:14"
+    "daily_change": 1.87,
+    "rsi_updated": "2026-12-24 13:27:13"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-04",
-      "rsi": 49.9,
-      "percentile": 48.7
-    },
-    {
       "date": "2026-12-07",
       "rsi": 46.5,
-      "percentile": 36.6,
-      "daily_change": -3.31
+      "percentile": 36.7
     },
     {
       "date": "2026-12-08",
@@ -56,7 +50,7 @@
     {
       "date": "2026-12-09",
       "rsi": 50.1,
-      "percentile": 49.1,
+      "percentile": 49.2,
       "daily_change": -0.54
     },
     {
@@ -74,7 +68,7 @@
     {
       "date": "2026-12-14",
       "rsi": 48.4,
-      "percentile": 42.8,
+      "percentile": 42.9,
       "daily_change": -0.37
     },
     {
@@ -92,7 +86,7 @@
     {
       "date": "2026-12-17",
       "rsi": 51.8,
-      "percentile": 53.8,
+      "percentile": 53.9,
       "daily_change": 0.28
     },
     {
@@ -110,7 +104,7 @@
     {
       "date": "2026-12-22",
       "rsi": 46.0,
-      "percentile": 34.5,
+      "percentile": 34.6,
       "daily_change": -3.66
     },
     {
@@ -118,6 +112,12 @@
       "rsi": 41.5,
       "percentile": 21.6,
       "daily_change": -3.45
+    },
+    {
+      "date": "2026-12-24",
+      "rsi": 44.6,
+      "percentile": 30.7,
+      "daily_change": 1.87
     }
   ],
   "stats": {
@@ -125,7 +125,7 @@
     "median": 50.3,
     "min": 16.5,
     "max": 89.4,
-    "total": 782,
+    "total": 783,
     "oversold_pct": 4.6,
     "overbought_pct": 8.7,
     "percentile_values": {
@@ -141,15 +141,15 @@
       "50": 50.3,
       "55": 52.1,
       "60": 53.5,
-      "65": 55.1,
+      "65": 55.0,
       "70": 56.7,
-      "75": 59.6,
+      "75": 59.5,
       "80": 62.7,
       "85": 65.0,
       "90": 68.7,
-      "95": 74.6
+      "95": 74.5
     },
-    "current_percentile": 21.6,
+    "current_percentile": 30.7,
     "distribution": [
       {
         "range": "15-20",
@@ -178,8 +178,8 @@
       },
       {
         "range": "40-45",
-        "count": 110,
-        "percent": 14.1
+        "count": 111,
+        "percent": 14.2
       },
       {
         "range": "45-50",
@@ -672,14 +672,14 @@
     }
   },
   "bollinger": {
-    "ma20": 1.3434,
-    "upper": 1.456,
-    "lower": 1.2308,
-    "current_price": 1.2718,
-    "percent_b": 18.2,
-    "bandwidth": 16.76,
-    "dist_to_lower": 3.33,
-    "dist_to_upper": -12.65,
+    "ma20": 1.3507,
+    "upper": 1.4245,
+    "lower": 1.2769,
+    "current_price": 1.2956,
+    "percent_b": 12.7,
+    "bandwidth": 10.93,
+    "dist_to_lower": 1.47,
+    "dist_to_upper": -9.05,
     "position": "中轨下方",
     "signal": "偏弱",
     "period": 20
@@ -687,8 +687,8 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 32.1,
-      "percentile": 15.0,
+      "value": 40.2,
+      "percentile": 28.9,
       "zone": "偏弱",
       "mean": 51.0,
       "min": 4.7,
@@ -696,8 +696,8 @@
     },
     "RSI_14": {
       "period": 14,
-      "value": 41.5,
-      "percentile": 21.6,
+      "value": 44.6,
+      "percentile": 30.7,
       "zone": "偏弱",
       "mean": 51.2,
       "min": 16.5,
@@ -705,8 +705,8 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 43.2,
-      "percentile": 18.9,
+      "value": 44.5,
+      "percentile": 22.8,
       "zone": "偏弱",
       "mean": 51.5,
       "min": 22.8,
@@ -716,7 +716,7 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 41.5,
+    "current_rsi": 44.6,
     "极度超卖": {
       "count": 2,
       "avg_5d_return": -1.04,
@@ -733,24 +733,19 @@
       "win_rate": 30.8
     },
     "偏弱": {
-      "count": 15,
+      "count": 16,
       "avg_5d_return": -4.29,
       "win_rate": 21.4
     },
     "中性": {
       "count": 21,
-      "avg_5d_return": -2.61,
-      "win_rate": 35.3
-    },
-    "偏强": {
-      "count": 2,
-      "avg_5d_return": -9.87,
-      "win_rate": 0.0
+      "avg_5d_return": -2.76,
+      "win_rate": 33.3
     }
   },
   "weekly_rsi": {
-    "value": 38.5,
-    "percentile": 16.7,
+    "value": 39.3,
+    "percentile": 19.2,
     "zone": "偏弱",
     "mean": 54.5,
     "min": 21.8,

@@ -3,49 +3,43 @@
   "asset_name": "易方达中证港股通消费主题ETF",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 1162,
+  "total_records": 1163,
   "date_range": {
     "start": "2022-03-14",
-    "end": "2026-12-23"
+    "end": "2026-12-24"
   },
   "fund_years": 4.8,
   "data_quality": {
-    "data_source": "Eastmoney pingzhongdata",
+    "data_source": "Eastmoney pingzhongdata + F10 tail",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "latest_verified": true,
-    "expected_records": 1162,
-    "parsed_records": 1162,
+    "expected_records": 1163,
+    "parsed_records": 1163,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-23",
-    "price": 1.1225,
-    "display_nav": 1.1225,
-    "cumulative_nav": 1.1225,
-    "display_daily_change": 0.69,
-    "rsi": 56.4,
-    "rsi_7": 57.3,
-    "percentile": 72.8,
+    "date": "2026-12-24",
+    "price": 1.1241,
+    "display_nav": 1.1241,
+    "cumulative_nav": 1.1241,
+    "display_daily_change": 0.14,
+    "rsi": 57.1,
+    "rsi_7": 58.6,
+    "percentile": 74.6,
     "status": "强势区",
     "suggestion": "可继续持有，关注回调机会",
-    "daily_change": 0.69,
-    "rsi_updated": "2026-12-23 13:19:59"
+    "daily_change": 0.14,
+    "rsi_updated": "2026-12-24 13:23:02"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-04",
-      "rsi": 49.3,
-      "percentile": 51.9
-    },
-    {
       "date": "2026-12-07",
       "rsi": 60.2,
-      "percentile": 82.2,
-      "daily_change": 2.36
+      "percentile": 82.2
     },
     {
       "date": "2026-12-08",
@@ -56,7 +50,7 @@
     {
       "date": "2026-12-09",
       "rsi": 55.1,
-      "percentile": 69.7,
+      "percentile": 69.6,
       "daily_change": -0.4
     },
     {
@@ -98,19 +92,19 @@
     {
       "date": "2026-12-18",
       "rsi": 52.4,
-      "percentile": 62.2,
+      "percentile": 62.1,
       "daily_change": 0.48
     },
     {
       "date": "2026-12-21",
       "rsi": 49.9,
-      "percentile": 54.4,
+      "percentile": 54.3,
       "daily_change": -0.51
     },
     {
       "date": "2026-12-22",
       "rsi": 53.4,
-      "percentile": 64.5,
+      "percentile": 64.4,
       "daily_change": 0.75
     },
     {
@@ -118,14 +112,20 @@
       "rsi": 56.4,
       "percentile": 72.8,
       "daily_change": 0.69
+    },
+    {
+      "date": "2026-12-24",
+      "rsi": 57.1,
+      "percentile": 74.6,
+      "daily_change": 0.14
     }
   ],
   "stats": {
-    "mean": 49.2,
+    "mean": 49.3,
     "median": 48.9,
     "min": 20.9,
     "max": 88.8,
-    "total": 1148,
+    "total": 1149,
     "oversold_pct": 4.4,
     "overbought_pct": 3.5,
     "percentile_values": {
@@ -135,21 +135,21 @@
       "20": 39.3,
       "25": 41.4,
       "30": 43.3,
-      "35": 44.7,
+      "35": 44.8,
       "40": 46.2,
       "45": 47.6,
       "50": 48.9,
       "55": 50.2,
       "60": 51.7,
       "65": 53.6,
-      "70": 55.1,
+      "70": 55.2,
       "75": 57.4,
       "80": 59.2,
       "85": 61.1,
       "90": 64.0,
       "95": 67.9
     },
-    "current_percentile": 72.8,
+    "current_percentile": 74.6,
     "distribution": [
       {
         "range": "20-25",
@@ -188,13 +188,13 @@
       },
       {
         "range": "55-60",
-        "count": 147,
-        "percent": 12.8
+        "count": 148,
+        "percent": 12.9
       },
       {
         "range": "60-65",
         "count": 112,
-        "percent": 9.8
+        "percent": 9.7
       },
       {
         "range": "65-70",
@@ -269,7 +269,7 @@
       "rsi": 22.4,
       "price": 1.0279,
       "return_30d": 7.9,
-      "return_60d": null,
+      "return_60d": 9.4,
       "return_90d": null
     },
     {
@@ -466,8 +466,8 @@
           "max_drawdown": -7.7
         },
         "10": {
-          "signals": 40,
-          "drop_rate": 57.5,
+          "signals": 41,
+          "drop_rate": 56.1,
           "avg_return": 0.7,
           "max_rise": 24.9,
           "max_drop": -4.7,
@@ -667,14 +667,14 @@
     }
   },
   "bollinger": {
-    "ma20": 1.1117,
-    "upper": 1.1377,
-    "lower": 1.0857,
-    "current_price": 1.1225,
-    "percent_b": 70.8,
-    "bandwidth": 4.67,
-    "dist_to_lower": 3.39,
-    "dist_to_upper": -1.33,
+    "ma20": 1.1129,
+    "upper": 1.1388,
+    "lower": 1.087,
+    "current_price": 1.1241,
+    "percent_b": 71.6,
+    "bandwidth": 4.66,
+    "dist_to_lower": 3.42,
+    "dist_to_upper": -1.29,
     "position": "中轨上方",
     "signal": "中性",
     "period": 20
@@ -682,8 +682,8 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 57.3,
-      "percentile": 69.5,
+      "value": 58.6,
+      "percentile": 72.8,
       "zone": "偏强",
       "mean": 48.9,
       "min": 8.3,
@@ -691,17 +691,17 @@
     },
     "RSI_14": {
       "period": 14,
-      "value": 56.4,
-      "percentile": 72.8,
+      "value": 57.1,
+      "percentile": 74.6,
       "zone": "偏强",
-      "mean": 49.2,
+      "mean": 49.3,
       "min": 20.9,
       "max": 88.8
     },
     "RSI_28": {
       "period": 28,
-      "value": 55.3,
-      "percentile": 77.6,
+      "value": 55.6,
+      "percentile": 78.7,
       "zone": "偏强",
       "mean": 49.6,
       "min": 28.7,
@@ -711,11 +711,11 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 56.4,
+    "current_rsi": 57.1,
     "极度超卖": {
-      "count": 5,
-      "avg_5d_return": 1.01,
-      "win_rate": 80.0
+      "count": 4,
+      "avg_5d_return": 1.36,
+      "win_rate": 100.0
     },
     "超卖": {
       "count": 2,
@@ -734,11 +734,11 @@
     },
     "中性": {
       "count": 16,
-      "avg_5d_return": 0.8,
-      "win_rate": 66.7
+      "avg_5d_return": 0.86,
+      "win_rate": 69.2
     },
     "偏强": {
-      "count": 14,
+      "count": 15,
       "avg_5d_return": 1.08,
       "win_rate": 61.5
     },
@@ -754,8 +754,8 @@
     }
   },
   "weekly_rsi": {
-    "value": 52.7,
-    "percentile": 61.5,
+    "value": 53.0,
+    "percentile": 62.8,
     "zone": "偏强",
     "mean": 49.7,
     "min": 24.3,
