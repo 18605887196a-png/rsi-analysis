@@ -3,49 +3,43 @@
   "asset_name": "易方达增强回报债券B",
   "data_type": "cn_auto",
   "data_type_label": "未知",
-  "total_records": 4577,
+  "total_records": 4578,
   "date_range": {
     "start": "2008-03-19",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "fund_years": 18.8,
   "data_quality": {
     "data_source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "latest_verified": true,
-    "expected_records": 4577,
-    "parsed_records": 4577,
+    "expected_records": 4578,
+    "parsed_records": 4578,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-24",
-    "price": 2.5821,
-    "display_nav": 1.3921,
-    "cumulative_nav": 2.5821,
-    "display_daily_change": 0.0,
-    "rsi": 53.9,
-    "rsi_7": 57.4,
-    "percentile": 39.5,
+    "date": "2026-12-25",
+    "price": 2.5815,
+    "display_nav": 1.3915,
+    "cumulative_nav": 2.5815,
+    "display_daily_change": -0.02,
+    "rsi": 51.8,
+    "rsi_7": 52.8,
+    "percentile": 34.4,
     "status": "强势区",
     "suggestion": "可继续持有，关注回调机会",
-    "daily_change": 0.0,
-    "rsi_updated": "2026-12-24 13:08:19"
+    "daily_change": -0.02,
+    "rsi_updated": "2026-12-25 13:07:20"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-07",
-      "rsi": 52.0,
-      "percentile": 34.7
-    },
-    {
       "date": "2026-12-08",
       "rsi": 53.2,
-      "percentile": 37.6,
-      "daily_change": 0.02
+      "percentile": 37.6
     },
     {
       "date": "2026-12-09",
@@ -86,7 +80,7 @@
     {
       "date": "2026-12-17",
       "rsi": 48.4,
-      "percentile": 26.3,
+      "percentile": 26.2,
       "daily_change": -0.07
     },
     {
@@ -118,6 +112,12 @@
       "rsi": 53.9,
       "percentile": 39.5,
       "daily_change": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "rsi": 51.8,
+      "percentile": 34.4,
+      "daily_change": -0.02
     }
   ],
   "stats": {
@@ -125,7 +125,7 @@
     "median": 58.2,
     "min": 4.0,
     "max": 100.0,
-    "total": 4563,
+    "total": 4564,
     "oversold_pct": 3.7,
     "overbought_pct": 22.3,
     "percentile_values": {
@@ -149,7 +149,7 @@
       "90": 78.5,
       "95": 84.0
     },
-    "current_percentile": 39.5,
+    "current_percentile": 34.4,
     "distribution": [
       {
         "range": "0-5",
@@ -203,7 +203,7 @@
       },
       {
         "range": "50-55",
-        "count": 583,
+        "count": 584,
         "percent": 12.8
       },
       {
@@ -697,14 +697,14 @@
     }
   },
   "bollinger": {
-    "ma20": 2.5807,
-    "upper": 2.584,
-    "lower": 2.5773,
-    "current_price": 2.5821,
-    "percent_b": 71.1,
-    "bandwidth": 0.26,
-    "dist_to_lower": 0.18,
-    "dist_to_upper": -0.07,
+    "ma20": 2.5809,
+    "upper": 2.5839,
+    "lower": 2.5779,
+    "current_price": 2.5815,
+    "percent_b": 60.1,
+    "bandwidth": 0.23,
+    "dist_to_lower": 0.14,
+    "dist_to_upper": -0.09,
     "position": "中轨上方",
     "signal": "中性",
     "period": 20
@@ -712,8 +712,8 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 57.4,
-      "percentile": 47.3,
+      "value": 52.8,
+      "percentile": 38.7,
       "zone": "偏强",
       "mean": 58.2,
       "min": 1.4,
@@ -721,8 +721,8 @@
     },
     "RSI_14": {
       "period": 14,
-      "value": 53.9,
-      "percentile": 39.5,
+      "value": 51.8,
+      "percentile": 34.4,
       "zone": "偏强",
       "mean": 58.1,
       "min": 4.0,
@@ -730,8 +730,8 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 52.5,
-      "percentile": 29.9,
+      "value": 51.5,
+      "percentile": 26.7,
       "zone": "偏强",
       "mean": 58.1,
       "min": 11.2,
@@ -741,7 +741,7 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 53.9,
+    "current_rsi": 51.8,
     "偏弱": {
       "count": 9,
       "avg_5d_return": 0.07,
@@ -759,8 +759,8 @@
     }
   },
   "weekly_rsi": {
-    "value": 58.0,
-    "percentile": 30.2,
+    "value": 57.3,
+    "percentile": 27.3,
     "zone": "偏强",
     "mean": 64.7,
     "min": 30.1,

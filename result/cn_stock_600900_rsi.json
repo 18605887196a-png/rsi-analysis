@@ -3,44 +3,39 @@
   "asset_name": "长江电力",
   "data_type": "cn_stock",
   "data_type_label": "A股",
-  "total_records": 5188,
+  "total_records": 5189,
   "date_range": {
     "start": "2003-11-18",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "fund_years": 23.1,
   "data_quality": {
     "data_source": "Sina CN stock K-line",
     "price_basis": "close",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "latest_verified": null,
     "expected_records": null,
-    "parsed_records": 5188,
+    "parsed_records": 5189,
     "max_gap_days": null,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-24",
-    "price": 30.92,
+    "date": "2026-12-25",
+    "price": 30.91,
     "display_nav": null,
     "cumulative_nav": null,
     "display_daily_change": null,
-    "rsi": 55.5,
-    "rsi_7": 60.7,
-    "percentile": 65.5,
+    "rsi": 55.3,
+    "rsi_7": 60.3,
+    "percentile": 64.9,
     "status": "强势区",
     "suggestion": "可继续持有，关注回调机会",
-    "daily_change": 0.65,
-    "rsi_updated": "2026-12-24 13:27:57"
+    "daily_change": -0.03,
+    "rsi_updated": "2026-12-25 13:26:15"
   },
   "recent_rsi": [
-    {
-      "date": "2026-12-07",
-      "rsi": 57.6,
-      "percentile": 71.5
-    },
     {
       "date": "2026-12-08",
       "rsi": 47.8,
@@ -105,6 +100,11 @@
       "date": "2026-12-24",
       "rsi": 55.5,
       "percentile": 65.5
+    },
+    {
+      "date": "2026-12-25",
+      "rsi": 55.3,
+      "percentile": 64.9
     }
   ],
   "stats": {
@@ -112,7 +112,7 @@
     "median": 50.7,
     "min": 13.9,
     "max": 90.8,
-    "total": 5174,
+    "total": 5175,
     "oversold_pct": 3.4,
     "overbought_pct": 5.3,
     "percentile_values": {
@@ -136,7 +136,7 @@
       "90": 66.7,
       "95": 70.3
     },
-    "current_percentile": 65.5,
+    "current_percentile": 64.9,
     "distribution": [
       {
         "range": "10-15",
@@ -171,7 +171,7 @@
       {
         "range": "40-45",
         "count": 696,
-        "percent": 13.5
+        "percent": 13.4
       },
       {
         "range": "45-50",
@@ -185,7 +185,7 @@
       },
       {
         "range": "55-60",
-        "count": 689,
+        "count": 690,
         "percent": 13.3
       },
       {
@@ -669,14 +669,14 @@
     }
   },
   "bollinger": {
-    "ma20": 30.727,
-    "upper": 31.3888,
-    "lower": 30.0652,
-    "current_price": 30.92,
-    "percent_b": 64.6,
-    "bandwidth": 4.31,
-    "dist_to_lower": 2.84,
-    "dist_to_upper": -1.49,
+    "ma20": 30.7115,
+    "upper": 31.34,
+    "lower": 30.083,
+    "current_price": 30.91,
+    "percent_b": 65.8,
+    "bandwidth": 4.09,
+    "dist_to_lower": 2.75,
+    "dist_to_upper": -1.37,
     "position": "中轨上方",
     "signal": "中性",
     "period": 20
@@ -684,8 +684,8 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 60.7,
-      "percentile": 71.2,
+      "value": 60.3,
+      "percentile": 70.3,
       "zone": "偏强",
       "mean": 51.2,
       "min": 8.2,
@@ -693,8 +693,8 @@
     },
     "RSI_14": {
       "period": 14,
-      "value": 55.5,
-      "percentile": 65.5,
+      "value": 55.3,
+      "percentile": 64.9,
       "zone": "偏强",
       "mean": 51.2,
       "min": 13.9,
@@ -702,8 +702,8 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 55.6,
-      "percentile": 71.7,
+      "value": 55.5,
+      "percentile": 71.5,
       "zone": "偏强",
       "mean": 51.1,
       "min": 21.7,
@@ -713,14 +713,14 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 55.5,
+    "current_rsi": 55.3,
     "中性": {
-      "count": 19,
-      "avg_5d_return": 1.28,
+      "count": 18,
+      "avg_5d_return": 1.23,
       "win_rate": 81.2
     },
     "偏强": {
-      "count": 27,
+      "count": 28,
       "avg_5d_return": 0.49,
       "win_rate": 53.8
     },
@@ -736,8 +736,8 @@
     }
   },
   "weekly_rsi": {
-    "value": 65.3,
-    "percentile": 84.9,
+    "value": 65.2,
+    "percentile": 84.8,
     "zone": "偏强",
     "mean": 52.3,
     "min": 19.0,
