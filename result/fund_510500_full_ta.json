@@ -1,99 +1,94 @@
 {
   "data_type": "cn_fund",
   "is_fund": true,
-  "total_records": 3365,
+  "total_records": 3366,
   "date_range": {
     "start": "2013-02-06",
-    "end": "2026-12-25"
+    "end": "2026-12-28"
   },
-  "latest_price": 6.3597,
-  "cumulative_nav": 2.1669,
-  "analysis_price": 2.1669,
-  "latest_date": "2026-12-25",
+  "latest_price": 6.3539,
+  "cumulative_nav": 2.165,
+  "analysis_price": 2.165,
+  "latest_date": "2026-12-28",
   "data_quality": {
     "source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-28",
     "latest_verified": true,
-    "expected_records": 3365,
-    "parsed_records": 3365,
+    "expected_records": 3366,
+    "parsed_records": 3366,
     "max_gap_days": 14,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 2.1954,
-    "EMA5_prev": 2.2096,
-    "EMA10": 2.2069,
-    "EMA10_prev": 2.2158,
-    "EMA20": 2.2097,
-    "EMA20_prev": 2.2143,
-    "EMA50": 2.2573,
-    "EMA50_prev": 2.261,
-    "EMA60": 2.2808,
-    "EMA60_prev": 2.2847,
-    "EMA100": 2.3651,
-    "EMA100_prev": 2.3691,
-    "EMA200": 2.4516,
-    "EMA200_prev": 2.4545
+    "EMA5": 2.1853,
+    "EMA5_prev": 2.1954,
+    "EMA10": 2.1993,
+    "EMA10_prev": 2.2069,
+    "EMA20": 2.2055,
+    "EMA20_prev": 2.2097,
+    "EMA50": 2.2537,
+    "EMA50_prev": 2.2573,
+    "EMA60": 2.277,
+    "EMA60_prev": 2.2808,
+    "EMA100": 2.3612,
+    "EMA100_prev": 2.3651,
+    "EMA200": 2.4488,
+    "EMA200_prev": 2.4516
   },
   "ma_alignment": "空头排列",
   "price_vs_ma": {
     "EMA5": {
       "position": "下方",
-      "pct": -1.3
+      "pct": -0.93
     },
     "EMA10": {
       "position": "下方",
-      "pct": -1.81
+      "pct": -1.56
     },
     "EMA20": {
       "position": "下方",
-      "pct": -1.94
+      "pct": -1.84
     },
     "EMA50": {
       "position": "下方",
-      "pct": -4.0
+      "pct": -3.94
     },
     "EMA60": {
       "position": "下方",
-      "pct": -4.99
+      "pct": -4.92
     },
     "EMA100": {
       "position": "下方",
-      "pct": -8.38
+      "pct": -8.31
     },
     "EMA200": {
       "position": "下方",
-      "pct": -11.61
+      "pct": -11.59
     }
   },
   "ema60": {
-    "price": 2.1669,
-    "value": 2.2808,
-    "distance_pct": -4.99,
+    "price": 2.165,
+    "value": 2.277,
+    "distance_pct": -4.92,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 2.1669,
-    "value": 2.2808,
-    "distance_pct": -4.99,
+    "price": 2.165,
+    "value": 2.277,
+    "distance_pct": -4.92,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": -0.0055,
-    "DEA": -0.0029,
-    "MACD_hist": -0.0052,
-    "DIF_prev": -0.0018,
-    "DEA_prev": -0.0023,
-    "signal": "死叉",
+    "DIF": -0.0086,
+    "DEA": -0.0041,
+    "MACD_hist": -0.009,
+    "DIF_prev": -0.0055,
+    "DEA_prev": -0.0029,
+    "signal": "DIF<DEA空头",
     "trend": [
-      {
-        "DIF": 0.0041,
-        "DEA": -0.0047,
-        "hist": 0.0176
-      },
       {
         "DIF": 0.0034,
         "DEA": -0.003,
@@ -113,6 +108,11 @@
         "DIF": -0.0055,
         "DEA": -0.0029,
         "hist": -0.0052
+      },
+      {
+        "DIF": -0.0086,
+        "DEA": -0.0041,
+        "hist": -0.009
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 2.2729,
-    "ma20": 2.2227,
-    "lower": 2.1725,
-    "current_price": 2.1669,
-    "percent_b": -5.6,
-    "bandwidth": 4.52,
-    "dist_to_lower": -0.26,
-    "dist_to_upper": -4.67,
-    "position": "触及下轨",
+    "upper": 2.2734,
+    "ma20": 2.2186,
+    "lower": 2.1639,
+    "current_price": 2.165,
+    "percent_b": 1.0,
+    "bandwidth": 4.94,
+    "dist_to_lower": 0.05,
+    "dist_to_upper": -4.77,
+    "position": "中轨下方",
     "series": {
       "dates": [
-        "2026-09-28",
         "2026-09-29",
         "2026-09-30",
         "2026-10-08",
@@ -194,10 +193,10 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-28"
       ],
       "upper": [
-        2.6896,
         2.6823,
         2.679,
         2.6892,
@@ -256,10 +255,10 @@
         2.3365,
         2.3164,
         2.2734,
-        2.2729
+        2.2729,
+        2.2734
       ],
       "mid": [
-        2.6102,
         2.6022,
         2.5956,
         2.588,
@@ -318,10 +317,10 @@
         2.2057,
         2.2136,
         2.2226,
-        2.2227
+        2.2227,
+        2.2186
       ],
       "lower": [
-        2.5308,
         2.522,
         2.5121,
         2.4869,
@@ -380,10 +379,10 @@
         2.0748,
         2.1109,
         2.1718,
-        2.1725
+        2.1725,
+        2.1639
       ],
       "price": [
-        2.5114,
         2.524,
         2.5228,
         2.4622,
@@ -442,7 +441,8 @@
         2.2208,
         2.1855,
         2.1969,
-        2.1669
+        2.1669,
+        2.165
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": -2.3,
-    "10d": -2.48,
-    "20d": 0.12,
-    "50d": -6.2,
-    "100d": -12.53,
-    "200d": -21.67,
+    "5d": -3.73,
+    "10d": -2.98,
+    "20d": -3.67,
+    "50d": -6.7,
+    "100d": -14.62,
+    "200d": -22.21,
     "max_drawdown": -63.22
   },
   "support_resistance": {
@@ -479,28 +479,26 @@
       2.2428,
       2.3335
     ],
-    "current_price": 2.1669
+    "current_price": 2.165
   },
   "trend_strength": {
     "direction": "下跌",
     "strength": "弱",
-    "deviation_pct": -2.51,
-    "slope_10d": -2.9,
+    "deviation_pct": -2.42,
+    "slope_10d": -3.49,
     "ma_period": 20,
-    "ma_value": 2.2227
+    "ma_value": 2.2186
   },
   "rsi_divergence": null,
   "signal_summary": {
-    "bull": 1,
-    "bear": 4,
+    "bull": 0,
+    "bear": 3,
     "overall": "偏空",
     "details": [
-      "MACD 死叉",
-      "价格触及布林带下轨",
       "均线空头排列"
     ]
   },
   "symbol": "510500",
   "asset_name": "南方中证500ETF",
-  "ta_updated": "2026-12-27 13:15:09"
+  "ta_updated": "2026-12-28 13:41:21"
 }

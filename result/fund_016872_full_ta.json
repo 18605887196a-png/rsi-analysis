@@ -1,40 +1,40 @@
 {
   "data_type": "cn_auto",
   "is_fund": true,
-  "total_records": 989,
+  "total_records": 990,
   "date_range": {
     "start": "2022-11-17",
-    "end": "2026-12-25"
+    "end": "2026-12-28"
   },
   "latest_price": 1.1129,
   "cumulative_nav": 1.1129,
   "analysis_price": 1.1129,
-  "latest_date": "2026-12-25",
+  "latest_date": "2026-12-28",
   "data_quality": {
-    "source": "Eastmoney pingzhongdata",
+    "source": "Eastmoney pingzhongdata + F10 tail",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-28",
     "latest_verified": true,
-    "expected_records": 989,
-    "parsed_records": 989,
+    "expected_records": 990,
+    "parsed_records": 990,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 1.1137,
-    "EMA5_prev": 1.1141,
-    "EMA10": 1.115,
-    "EMA10_prev": 1.1154,
-    "EMA20": 1.1168,
-    "EMA20_prev": 1.1172,
-    "EMA50": 1.1195,
-    "EMA50_prev": 1.1198,
-    "EMA60": 1.1199,
-    "EMA60_prev": 1.1201,
-    "EMA100": 1.1199,
-    "EMA100_prev": 1.1201,
+    "EMA5": 1.1134,
+    "EMA5_prev": 1.1137,
+    "EMA10": 1.1146,
+    "EMA10_prev": 1.115,
+    "EMA20": 1.1164,
+    "EMA20_prev": 1.1168,
+    "EMA50": 1.1193,
+    "EMA50_prev": 1.1195,
+    "EMA60": 1.1196,
+    "EMA60_prev": 1.1199,
+    "EMA100": 1.1198,
+    "EMA100_prev": 1.1199,
     "EMA200": 1.1163,
     "EMA200_prev": 1.1163
   },
@@ -42,27 +42,27 @@
   "price_vs_ma": {
     "EMA5": {
       "position": "下方",
-      "pct": -0.07
+      "pct": -0.04
     },
     "EMA10": {
       "position": "下方",
-      "pct": -0.19
+      "pct": -0.15
     },
     "EMA20": {
       "position": "下方",
-      "pct": -0.35
+      "pct": -0.31
     },
     "EMA50": {
       "position": "下方",
-      "pct": -0.59
+      "pct": -0.57
     },
     "EMA60": {
       "position": "下方",
-      "pct": -0.63
+      "pct": -0.6
     },
     "EMA100": {
       "position": "下方",
-      "pct": -0.63
+      "pct": -0.62
     },
     "EMA200": {
       "position": "下方",
@@ -71,29 +71,24 @@
   },
   "ema60": {
     "price": 1.1129,
-    "value": 1.1199,
-    "distance_pct": -0.63,
+    "value": 1.1196,
+    "distance_pct": -0.6,
     "price_source": "adj_nav"
   },
   "ma60": {
     "price": 1.1129,
-    "value": 1.1199,
-    "distance_pct": -0.63,
+    "value": 1.1196,
+    "distance_pct": -0.6,
     "price_source": "adj_nav"
   },
   "macd": {
     "DIF": -0.0022,
-    "DEA": -0.0018,
-    "MACD_hist": -0.0008,
-    "DIF_prev": -0.0021,
-    "DEA_prev": -0.0017,
+    "DEA": -0.0019,
+    "MACD_hist": -0.0007,
+    "DIF_prev": -0.0022,
+    "DEA_prev": -0.0018,
     "signal": "DIF<DEA空头",
     "trend": [
-      {
-        "DIF": -0.0016,
-        "DEA": -0.0014,
-        "hist": -0.0005
-      },
       {
         "DIF": -0.0018,
         "DEA": -0.0015,
@@ -113,6 +108,11 @@
         "DIF": -0.0022,
         "DEA": -0.0018,
         "hist": -0.0008
+      },
+      {
+        "DIF": -0.0022,
+        "DEA": -0.0019,
+        "hist": -0.0007
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 1.1217,
-    "ma20": 1.1171,
-    "lower": 1.1124,
+    "upper": 1.1219,
+    "ma20": 1.1168,
+    "lower": 1.1118,
     "current_price": 1.1129,
-    "percent_b": 5.7,
-    "bandwidth": 0.84,
-    "dist_to_lower": 0.05,
-    "dist_to_upper": -0.79,
+    "percent_b": 10.7,
+    "bandwidth": 0.9,
+    "dist_to_lower": 0.1,
+    "dist_to_upper": -0.8,
     "position": "中轨下方",
     "series": {
       "dates": [
-        "2026-09-28",
         "2026-09-29",
         "2026-09-30",
         "2026-10-08",
@@ -194,10 +193,10 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-28"
       ],
       "upper": [
-        1.1245,
         1.1247,
         1.1248,
         1.125,
@@ -256,10 +255,10 @@
         1.1214,
         1.1214,
         1.1215,
-        1.1217
+        1.1217,
+        1.1219
       ],
       "mid": [
-        1.1227,
         1.1228,
         1.123,
         1.1232,
@@ -318,10 +317,10 @@
         1.1179,
         1.1175,
         1.1173,
-        1.1171
+        1.1171,
+        1.1168
       ],
       "lower": [
-        1.1208,
         1.121,
         1.1211,
         1.1213,
@@ -380,10 +379,10 @@
         1.1144,
         1.1137,
         1.113,
-        1.1124
+        1.1124,
+        1.1118
       ],
       "price": [
-        1.1242,
         1.1245,
         1.1244,
         1.1248,
@@ -442,6 +441,7 @@
         1.1135,
         1.1133,
         1.1131,
+        1.1129,
         1.1129
       ]
     }
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": -0.22,
-    "10d": -0.55,
+    "5d": -0.11,
+    "10d": -0.54,
     "20d": -0.37,
-    "50d": -1.16,
-    "100d": -0.55,
-    "200d": 0.64,
+    "50d": -1.18,
+    "100d": -0.56,
+    "200d": 0.62,
     "max_drawdown": -1.29
   },
   "support_resistance": {
@@ -478,12 +478,12 @@
     "current_price": 1.1129
   },
   "trend_strength": {
-    "direction": "下跌",
+    "direction": "横盘",
     "strength": "无",
-    "deviation_pct": -0.37,
-    "slope_10d": -0.54,
+    "deviation_pct": -0.35,
+    "slope_10d": -0.49,
     "ma_period": 20,
-    "ma_value": 1.1171
+    "ma_value": 1.1168
   },
   "rsi_divergence": null,
   "signal_summary": {
@@ -496,5 +496,5 @@
   },
   "symbol": "016872",
   "asset_name": "华富吉富30天滚动持有中短债C",
-  "ta_updated": "2026-12-27 13:01:30"
+  "ta_updated": "2026-12-28 13:07:37"
 }
