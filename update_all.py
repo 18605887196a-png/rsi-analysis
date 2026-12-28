@@ -39,6 +39,7 @@ TYPE_PREFIXES = {
     'cn_stock': 'cn_stock',
     'cn_fund': 'fund',
     'hk_fund': 'hk_fund',
+    'qdii_fund': 'qdii_fund',
     'cn_auto': 'fund',
     'cn_bond': 'fund',
     'private_fund': 'fund',
@@ -159,6 +160,7 @@ def sync_watchlist(funds):
         'cn_fund': 'A股基金',
         'cn_auto': 'A股基金',
         'hk_fund': '香港基金',
+        'qdii_fund': 'QDII基金',
         'cn_bond': '纯债基金',
         'private_fund': '私募基金',
     }

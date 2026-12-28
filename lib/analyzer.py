@@ -27,6 +27,7 @@ class RSIAnalyzer:
             'cn_stock': 'A股',
             'cn_fund': 'A股基金',
             'hk_fund': '香港基金',
+            'qdii_fund': 'QDII基金',
             'private_fund': '私募基金'
         }
         # 保留原始 df 用于生成图表
@@ -59,9 +60,9 @@ class RSIAnalyzer:
         display_nav = None
         cumulative_nav = None
         display_daily_change = None
-        if self.data_type in ('cn_fund', 'hk_fund', 'cn_auto', 'private_fund') and 'unit_nav' in df.columns:
+        if self.data_type in ('cn_fund', 'hk_fund', 'cn_auto', 'private_fund', 'qdii_fund') and 'unit_nav' in df.columns:
             display_nav = round(float(latest['unit_nav']), 4)
-        if self.data_type in ('cn_fund', 'hk_fund', 'cn_auto', 'private_fund') and 'acc_nav' in df.columns:
+        if self.data_type in ('cn_fund', 'hk_fund', 'cn_auto', 'private_fund', 'qdii_fund') and 'acc_nav' in df.columns:
             cumulative_nav = round(float(latest['acc_nav']), 4)
         if 'adj_nav' in df.columns:
             valid_df = df[df['RSI_14'].notna()]
@@ -70,7 +71,7 @@ class RSIAnalyzer:
                 cur_adj = float(latest['adj_nav'])
                 if prev_adj and prev_adj > 0:
                     display_daily_change = round((cur_adj - prev_adj) / prev_adj * 100, 2)
-        elif self.data_type in ('cn_fund', 'hk_fund', 'cn_auto', 'private_fund') and 'unit_nav' in df.columns:
+        elif self.data_type in ('cn_fund', 'hk_fund', 'cn_auto', 'private_fund', 'qdii_fund') and 'unit_nav' in df.columns:
             valid_df = df[df['RSI_14'].notna()]
             if len(valid_df) >= 2:
                 prev_unit = float(valid_df.iloc[-2]['unit_nav'])
@@ -1046,6 +1047,7 @@ class RSIAnalyzer:
             'cn_auto': 'fund',
             'private_fund': 'fund',
             'hk_fund': 'hk_fund',
+            'qdii_fund': 'qdii_fund',
         }.get(self.data_type, 'asset')
 
         # JSON
@@ -1499,6 +1501,7 @@ class RSIAnalyzer:
             'cn_auto': 'fund',
             'private_fund': 'fund',
             'hk_fund': 'hk_fund',
+            'qdii_fund': 'qdii_fund',
         }.get(self.data_type, 'asset')
 
         rsi_val = int(result['target_rsi'])

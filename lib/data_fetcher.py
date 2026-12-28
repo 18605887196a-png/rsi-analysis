@@ -83,6 +83,9 @@ def detect_type(symbol):
     - 968xxx: 香港基金
     """
     s = symbol.strip().upper()
+    # 汇丰 QDII 代客境外理财代码（IPFDxxxx）
+    if s.startswith('IPFD'):
+        return 'qdii_fund', s
     # Yahoo 指数: ^VIX / ^GSPC / ^DJI 等 (^ 前缀，需保留 ^ 传给 Yahoo)
     if re.match(r'^\^[A-Z]+$', s):
         return 'us_stock', s
@@ -1012,6 +1015,132 @@ def fetch_hk_fund_history(fund_code):
     return _fetch_sina_fund_history(fund_code, fund_name)
 
 
+# 汇丰 QDII 代客境外理财份额（人民币对冲派息类）：国内基金源无此代码，
+# 按 ISIN 走境外官方/FT 日净值。2026-12-28 用户要求加入全球分类。
+QDII_FUNDS = {
+    'IPFD2095': {
+        'name': '富达环球股息基金-人民币对冲-分派',
+        'isin': 'LU1046421100',
+        'source': 'ft',
+        'ft_symbol': '535677667',
+    },
+    'IPFD2118': {
+        'name': '贝莱德智慧数据环球股票高息基金-人民币对冲-分派',
+        'isin': 'LU1149717743',
+        'source': 'blackrock',
+        'product_url': 'https://www.blackrock.com/cn/products/271612/'
+                       'bgf-global-enhanced-equity-yield-fund-a8-cnh-hedged',
+    },
+}
+
+
+def _qdii_frame(rows, distributions, source, price_basis):
+    """rows: [(date_str, unit_nav)] 升序；distributions: [(ex_date_str, amount)]。
+    有派息记录时按除息前一日净值复权（股息再投资口径），nav_for_rsi 为复权净值。"""
+    df = pd.DataFrame(rows, columns=['date', 'unit_nav'])
+    df['date'] = pd.to_datetime(df['date'])
+    df = df.drop_duplicates(subset=['date']).sort_values('date').reset_index(drop=True)
+    factor = 1.0
+    factors = []
+    dists = sorted(distributions)
+    di = 0
+    for i, row in df.iterrows():
+        while di < len(dists) and pd.Timestamp(dists[di][0]) <= row['date']:
+            prev_nav = float(df['unit_nav'].iloc[i - 1]) if i > 0 else float(row['unit_nav'])
+            if prev_nav > 0:
+                factor *= 1.0 + float(dists[di][1]) / prev_nav
+            di += 1
+        factors.append(factor)
+    df['acc_nav'] = df['unit_nav'] * factors
+    df['nav_for_rsi'] = df['acc_nav']
+    df['daily_change'] = df['nav_for_rsi'].pct_change() * 100
+    df.attrs.update(data_source=source, price_basis=price_basis)
+    return df
+
+
+def _fetch_blackrock_qdii(info):
+    """贝莱德官网产品页 XLS 下载：历史资料（日净值）+ 派息纪录（除息日/金额）。"""
+    headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
+                             'AppleWebKit/537.36 Chrome/120 Safari/537.36'}
+    page = requests.get(info['product_url'], headers=headers, timeout=60)
+    page.raise_for_status()
+    m = re.search(r'(/cn/products/\d+/[^"\']+\.ajax\?fileType=xls[^"\']*)', page.text)
+    if not m:
+        raise ValueError('贝莱德产品页未找到历史净值下载链接')
+    xls_url = 'https://www.blackrock.com' + m.group(1).replace('&amp;', '&')
+    resp = requests.get(xls_url, headers={**headers, 'Referer': info['product_url']},
+                        timeout=120)
+    resp.raise_for_status()
+    text = resp.content.decode('utf-8-sig', errors='replace')
+    sheets = {}
+    parts = re.split(r'<ss:Worksheet ss:Name="([^"]+)">', text)
+    for i in range(1, len(parts), 2):
+        rows = re.findall(r'<ss:Row[^>]*>(.*?)</ss:Row>', parts[i + 1], re.S)
+        sheets[parts[i]] = [re.findall(r'<ss:Data[^>]*>([^<]*)</ss:Data>', r)
+                            for r in rows]
+
+    def cn_date(s):
+        m2 = re.match(r'(\d{4})年(\d{1,2})月(\d{1,2})日', s or '')
+        return f"{m2.group(1)}-{int(m2.group(2)):02d}-{int(m2.group(3)):02d}" if m2 else None
+
+    nav_rows = []
+    for cells in sheets.get('历史资料', []):
+        if len(cells) >= 2 and cn_date(cells[0]):
+            try:
+                nav_rows.append((cn_date(cells[0]), float(cells[1])))
+            except ValueError:
+                pass
+    dists = []
+    for cells in sheets.get('派息纪录', []):
+        if len(cells) >= 2 and cn_date(cells[0]):
+            try:
+                dists.append((cn_date(cells[0]), float(cells[1])))
+            except ValueError:
+                pass
+    if len(nav_rows) < 100:
+        raise ValueError(f'贝莱德历史净值行数异常: {len(nav_rows)}')
+    return _qdii_frame(sorted(nav_rows), dists,
+                       'BlackRock official NAV history (distribution-adjusted)',
+                       'distribution_adjusted_nav')
+
+
+def _fetch_ft_qdii(info):
+    """FT markets chartapi 日净值（富达人民币份额净值本身只报 1 位小数）。
+    该份额年化派息约 1%，无公开派息全表，RSI 用单位净值口径。"""
+    headers = {'User-Agent': 'Mozilla/5.0',
+               'Referer': f"https://markets.ft.com/data/funds/tearsheet/summary"
+                          f"?s={info['isin']}:CNY",
+               'Content-Type': 'application/json'}
+    payload = {'days': 5000, 'dataNormalized': False, 'dataPeriod': 'Day',
+               'dataInterval': 1, 'realtime': False, 'yFormat': '0.###',
+               'timeServiceFormat': 'JSON', 'returnDateType': 'ISO8601',
+               'elements': [{'Type': 'price', 'Symbol': info['ft_symbol'],
+                             'Params': {}}]}
+    resp = requests.post('https://markets.ft.com/data/chartapi/series',
+                         headers=headers, json=payload, timeout=120)
+    resp.raise_for_status()
+    data = resp.json()
+    dates = data['Dates']
+    values = data['Elements'][0]['ComponentSeries'][0]['Values']
+    rows = [(d[:10], float(v)) for d, v in zip(dates, values) if v]
+    if len(rows) < 100:
+        raise ValueError(f'FT 历史净值行数异常: {len(rows)}')
+    return _qdii_frame(rows, [], 'FT markets daily NAV', 'unit_nav')
+
+
+def fetch_qdii_fund_history(symbol):
+    info = QDII_FUNDS[symbol]
+    print(f"正在获取 QDII 基金 {symbol}（{info['name']}，{info['isin']}）的历史净值数据...")
+    if info['source'] == 'blackrock':
+        df = _fetch_blackrock_qdii(info)
+    else:
+        df = _fetch_ft_qdii(info)
+    print(f"成功获取 {len(df)} 条历史净值记录")
+    print(f"数据范围：{df['date'].min().strftime('%Y-%m-%d')} 至 "
+          f"{df['date'].max().strftime('%Y-%m-%d')}")
+    return df, info['name']
+
+
 def get_cn_stock_name(stock_code):
     """获取A股股票名称"""
     # 确定市场前缀
@@ -1193,6 +1322,16 @@ def fetch_data(symbol, data_type):
 
     elif data_type == 'hk_fund':
         result = fetch_hk_fund_history(symbol)
+        if result is None or len(result[0]) == 0:
+            return None, None, None
+        df, fund_name = result
+        df = apply_start_override(symbol, df)
+        for p in [7, 14]:
+            df[f'RSI_{p}'] = calculate_rsi(df['nav_for_rsi'].tolist(), p)
+        return df, 'nav_for_rsi', fund_name
+
+    elif data_type == 'qdii_fund':
+        result = fetch_qdii_fund_history(symbol)
         if result is None or len(result[0]) == 0:
             return None, None, None
         df, fund_name = result
