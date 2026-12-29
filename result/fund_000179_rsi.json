@@ -3,26 +3,26 @@
   "asset_name": "广发美国房地产指数人民币(QDII)A",
   "data_type": "cn_auto",
   "data_type_label": "未知",
-  "total_records": 3234,
+  "total_records": 3235,
   "date_range": {
     "start": "2013-08-09",
-    "end": "2026-12-25"
+    "end": "2026-12-28"
   },
   "fund_years": 13.4,
   "data_quality": {
     "data_source": "Eastmoney pingzhongdata + F10 tail",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-28",
     "latest_verified": true,
-    "expected_records": 3234,
-    "parsed_records": 3234,
+    "expected_records": 3235,
+    "parsed_records": 3235,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "price": 1.931,
     "display_nav": 1.258,
     "cumulative_nav": 1.931,
@@ -33,19 +33,13 @@
     "status": "强势区",
     "suggestion": "可继续持有，关注回调机会",
     "daily_change": 0.0,
-    "rsi_updated": "2026-12-28 12:56:07"
+    "rsi_updated": "2026-12-29 12:55:54"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-08",
-      "rsi": 53.0,
-      "percentile": 49.6
-    },
-    {
       "date": "2026-12-09",
       "rsi": 53.0,
-      "percentile": 49.6,
-      "daily_change": 0.0
+      "percentile": 49.6
     },
     {
       "date": "2026-12-10",
@@ -118,6 +112,12 @@
       "rsi": 67.3,
       "percentile": 90.1,
       "daily_change": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "rsi": 67.3,
+      "percentile": 90.1,
+      "daily_change": 0.0
     }
   ],
   "stats": {
@@ -125,12 +125,12 @@
     "median": 53.2,
     "min": 18.1,
     "max": 83.4,
-    "total": 3220,
+    "total": 3221,
     "oversold_pct": 2.7,
     "overbought_pct": 5.8,
     "percentile_values": {
       "5": 33.3,
-      "10": 37.8,
+      "10": 37.9,
       "15": 41.0,
       "20": 43.4,
       "25": 45.2,
@@ -189,7 +189,7 @@
       {
         "range": "50-55",
         "count": 533,
-        "percent": 16.6
+        "percent": 16.5
       },
       {
         "range": "55-60",
@@ -203,7 +203,7 @@
       },
       {
         "range": "65-70",
-        "count": 270,
+        "count": 271,
         "percent": 8.4
       },
       {
@@ -667,16 +667,16 @@
     }
   },
   "bollinger": {
-    "ma20": 1.9002,
-    "upper": 1.9279,
-    "lower": 1.8725,
+    "ma20": 1.9022,
+    "upper": 1.9326,
+    "lower": 1.8718,
     "current_price": 1.931,
-    "percent_b": 105.7,
-    "bandwidth": 2.91,
-    "dist_to_lower": 3.12,
-    "dist_to_upper": 0.16,
-    "position": "触及上轨",
-    "signal": "强烈卖出",
+    "percent_b": 97.4,
+    "bandwidth": 3.19,
+    "dist_to_lower": 3.16,
+    "dist_to_upper": -0.08,
+    "position": "中轨上方",
+    "signal": "中性",
     "period": 20
   },
   "multi_tf_rsi": {
@@ -718,9 +718,9 @@
       "win_rate": 50.0
     },
     "超卖": {
-      "count": 4,
-      "avg_5d_return": 0.14,
-      "win_rate": 50.0
+      "count": 3,
+      "avg_5d_return": 0.27,
+      "win_rate": 66.7
     },
     "接近超卖": {
       "count": 3,
@@ -734,8 +734,8 @@
     },
     "中性": {
       "count": 26,
-      "avg_5d_return": 0.6,
-      "win_rate": 76.0
+      "avg_5d_return": 0.64,
+      "win_rate": 76.9
     },
     "偏强": {
       "count": 15,
@@ -743,19 +743,19 @@
       "win_rate": 38.5
     },
     "接近超买": {
-      "count": 3,
+      "count": 4,
       "avg_5d_return": -0.31,
       "win_rate": 0.0
     }
   },
   "weekly_rsi": {
     "value": 57.0,
-    "percentile": 60.3,
+    "percentile": 60.4,
     "zone": "偏强",
     "mean": 54.8,
     "min": 19.1,
     "max": 79.8,
-    "total_weeks": 673,
-    "as_of": "2026-12-25"
+    "total_weeks": 674,
+    "as_of": "2027-01-01"
   }
 }
