@@ -1,56 +1,50 @@
 {
   "symbol": "510720",
-  "asset_name": "国泰上证国有企业红利ETF",
+  "asset_name": "红利国企ETF国泰",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 643,
+  "total_records": 644,
   "date_range": {
     "start": "2024-04-30",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "fund_years": 2.7,
   "data_quality": {
     "data_source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "latest_verified": true,
-    "expected_records": 643,
-    "parsed_records": 643,
+    "expected_records": 644,
+    "parsed_records": 644,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-29",
-    "price": 1.1067,
-    "display_nav": 1.0003,
-    "cumulative_nav": 1.1067,
-    "display_daily_change": -0.06,
-    "rsi": 51.6,
-    "rsi_7": 58.0,
-    "percentile": 53.4,
+    "date": "2026-12-30",
+    "price": 1.1213,
+    "display_nav": 1.0149,
+    "cumulative_nav": 1.1213,
+    "display_daily_change": 1.32,
+    "rsi": 60.2,
+    "rsi_7": 72.6,
+    "percentile": 81.1,
     "status": "强势区",
     "suggestion": "可继续持有，关注回调机会",
-    "daily_change": -0.06,
-    "rsi_updated": "2026-12-29 13:40:11"
+    "daily_change": 1.32,
+    "rsi_updated": "2026-12-30 13:42:20"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-10",
-      "rsi": 48.0,
-      "percentile": 44.0
-    },
-    {
       "date": "2026-12-11",
       "rsi": 46.0,
-      "percentile": 37.4,
-      "daily_change": -0.33
+      "percentile": 37.3
     },
     {
       "date": "2026-12-14",
       "rsi": 49.0,
-      "percentile": 48.2,
+      "percentile": 48.1,
       "daily_change": 0.44
     },
     {
@@ -62,7 +56,7 @@
     {
       "date": "2026-12-16",
       "rsi": 45.4,
-      "percentile": 34.7,
+      "percentile": 34.6,
       "daily_change": -0.3
     },
     {
@@ -74,7 +68,7 @@
     {
       "date": "2026-12-18",
       "rsi": 45.2,
-      "percentile": 34.2,
+      "percentile": 34.1,
       "daily_change": 0.34
     },
     {
@@ -86,38 +80,44 @@
     {
       "date": "2026-12-22",
       "rsi": 47.2,
-      "percentile": 40.9,
+      "percentile": 40.8,
       "daily_change": 0.64
     },
     {
       "date": "2026-12-23",
       "rsi": 50.1,
-      "percentile": 49.9,
+      "percentile": 49.8,
       "daily_change": 0.38
     },
     {
       "date": "2026-12-24",
       "rsi": 45.5,
-      "percentile": 35.3,
+      "percentile": 35.2,
       "daily_change": -0.65
     },
     {
       "date": "2026-12-25",
       "rsi": 47.0,
-      "percentile": 39.9,
+      "percentile": 39.8,
       "daily_change": 0.19
     },
     {
       "date": "2026-12-28",
       "rsi": 52.1,
-      "percentile": 55.5,
+      "percentile": 55.4,
       "daily_change": 0.68
     },
     {
       "date": "2026-12-29",
       "rsi": 51.6,
-      "percentile": 53.4,
+      "percentile": 53.3,
       "daily_change": -0.06
+    },
+    {
+      "date": "2026-12-30",
+      "rsi": 60.2,
+      "percentile": 81.1,
+      "daily_change": 1.32
     }
   ],
   "stats": {
@@ -125,7 +125,7 @@
     "median": 50.1,
     "min": 22.5,
     "max": 78.1,
-    "total": 629,
+    "total": 630,
     "oversold_pct": 2.1,
     "overbought_pct": 3.3,
     "percentile_values": {
@@ -139,7 +139,7 @@
       "40": 47.1,
       "45": 48.2,
       "50": 50.1,
-      "55": 51.9,
+      "55": 52.0,
       "60": 53.6,
       "65": 55.3,
       "70": 56.6,
@@ -149,7 +149,7 @@
       "90": 64.6,
       "95": 68.6
     },
-    "current_percentile": 53.4,
+    "current_percentile": 81.1,
     "distribution": [
       {
         "range": "20-25",
@@ -189,12 +189,12 @@
       {
         "range": "55-60",
         "count": 103,
-        "percent": 16.4
+        "percent": 16.3
       },
       {
         "range": "60-65",
-        "count": 62,
-        "percent": 9.9
+        "count": 63,
+        "percent": 10.0
       },
       {
         "range": "65-70",
@@ -588,32 +588,32 @@
     }
   },
   "bollinger": {
-    "ma20": 1.101,
-    "upper": 1.1101,
-    "lower": 1.092,
-    "current_price": 1.1067,
-    "percent_b": 81.1,
-    "bandwidth": 1.65,
-    "dist_to_lower": 1.35,
-    "dist_to_upper": -0.31,
-    "position": "中轨上方",
-    "signal": "中性",
+    "ma20": 1.1021,
+    "upper": 1.1148,
+    "lower": 1.0895,
+    "current_price": 1.1213,
+    "percent_b": 125.9,
+    "bandwidth": 2.29,
+    "dist_to_lower": 2.92,
+    "dist_to_upper": 0.59,
+    "position": "触及上轨",
+    "signal": "卖出",
     "period": 20
   },
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 58.0,
-      "percentile": 67.5,
-      "zone": "偏强",
-      "mean": 50.7,
+      "value": 72.6,
+      "percentile": 89.5,
+      "zone": "超买",
+      "mean": 50.8,
       "min": 11.0,
       "max": 97.1
     },
     "RSI_14": {
       "period": 14,
-      "value": 51.6,
-      "percentile": 53.4,
+      "value": 60.2,
+      "percentile": 81.1,
       "zone": "偏强",
       "mean": 50.7,
       "min": 22.5,
@@ -621,39 +621,39 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 48.8,
-      "percentile": 38.9,
-      "zone": "偏弱",
+      "value": 52.8,
+      "percentile": 60.4,
+      "zone": "偏强",
       "mean": 51.0,
       "min": 31.9,
       "max": 66.8
     },
-    "consensus": "多周期不一致 (震荡)"
+    "consensus": "多周期偏强 (看跌风险)"
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 51.6,
+    "current_rsi": 60.2,
     "偏弱": {
       "count": 25,
       "avg_5d_return": 0.4,
       "win_rate": 72.0
     },
     "中性": {
-      "count": 31,
-      "avg_5d_return": -0.9,
+      "count": 30,
+      "avg_5d_return": -0.93,
       "win_rate": 23.1
     },
     "偏强": {
-      "count": 4,
+      "count": 5,
       "avg_5d_return": -2.01,
       "win_rate": 0.0
     }
   },
   "weekly_rsi": {
-    "value": 49.3,
-    "percentile": 35.2,
-    "zone": "偏弱",
-    "mean": 52.4,
+    "value": 52.5,
+    "percentile": 50.4,
+    "zone": "偏强",
+    "mean": 52.5,
     "min": 27.3,
     "max": 68.1,
     "total_weeks": 125,

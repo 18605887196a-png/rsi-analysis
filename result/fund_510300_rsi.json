@@ -1,51 +1,45 @@
 {
   "symbol": "510300",
-  "asset_name": "沪深300ETF华泰柏瑞",
+  "asset_name": "华泰柏瑞沪深300ETF",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 3563,
+  "total_records": 3564,
   "date_range": {
     "start": "2012-05-04",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "fund_years": 14.7,
   "data_quality": {
-    "data_source": "Eastmoney pingzhongdata",
+    "data_source": "Eastmoney pingzhongdata + F10 tail",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "latest_verified": true,
-    "expected_records": 3563,
-    "parsed_records": 3563,
+    "expected_records": 3564,
+    "parsed_records": 3564,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-29",
-    "price": 1.8063,
-    "display_nav": 3.9895,
-    "cumulative_nav": 1.8063,
-    "display_daily_change": 0.26,
-    "rsi": 35.6,
-    "rsi_7": 28.3,
-    "percentile": 10.0,
+    "date": "2026-12-30",
+    "price": 1.8208,
+    "display_nav": 4.0286,
+    "cumulative_nav": 1.8208,
+    "display_daily_change": 0.8,
+    "rsi": 44.4,
+    "rsi_7": 50.4,
+    "percentile": 30.4,
     "status": "弱势区",
     "suggestion": "可开始关注，等待更好入场点",
-    "daily_change": 0.26,
-    "rsi_updated": "2026-12-29 13:39:40"
+    "daily_change": 0.8,
+    "rsi_updated": "2026-12-30 13:41:43"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-10",
-      "rsi": 47.1,
-      "percentile": 38.4
-    },
-    {
       "date": "2026-12-11",
       "rsi": 43.9,
-      "percentile": 29.2,
-      "daily_change": -0.59
+      "percentile": 29.2
     },
     {
       "date": "2026-12-14",
@@ -118,6 +112,12 @@
       "rsi": 35.6,
       "percentile": 10.0,
       "daily_change": 0.26
+    },
+    {
+      "date": "2026-12-30",
+      "rsi": 44.4,
+      "percentile": 30.4,
+      "daily_change": 0.8
     }
   ],
   "stats": {
@@ -125,7 +125,7 @@
     "median": 51.0,
     "min": 17.4,
     "max": 93.6,
-    "total": 3549,
+    "total": 3550,
     "oversold_pct": 3.4,
     "overbought_pct": 8.2,
     "percentile_values": {
@@ -149,7 +149,7 @@
       "90": 68.5,
       "95": 73.8
     },
-    "current_percentile": 10.0,
+    "current_percentile": 30.4,
     "distribution": [
       {
         "range": "15-20",
@@ -178,7 +178,7 @@
       },
       {
         "range": "40-45",
-        "count": 501,
+        "count": 502,
         "percent": 14.1
       },
       {
@@ -677,14 +677,14 @@
     }
   },
   "bollinger": {
-    "ma20": 1.8319,
-    "upper": 1.866,
-    "lower": 1.7979,
-    "current_price": 1.8063,
-    "percent_b": 12.4,
-    "bandwidth": 3.72,
-    "dist_to_lower": 0.47,
-    "dist_to_upper": -3.2,
+    "ma20": 1.8296,
+    "upper": 1.8599,
+    "lower": 1.7993,
+    "current_price": 1.8208,
+    "percent_b": 35.4,
+    "bandwidth": 3.31,
+    "dist_to_lower": 1.19,
+    "dist_to_upper": -2.1,
     "position": "中轨下方",
     "signal": "偏弱",
     "period": 20
@@ -692,17 +692,17 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 28.3,
-      "percentile": 8.9,
-      "zone": "超卖",
+      "value": 50.4,
+      "percentile": 48.1,
+      "zone": "偏强",
       "mean": 51.7,
       "min": 7.3,
       "max": 98.2
     },
     "RSI_14": {
       "period": 14,
-      "value": 35.6,
-      "percentile": 10.0,
+      "value": 44.4,
+      "percentile": 30.4,
       "zone": "偏弱",
       "mean": 51.6,
       "min": 17.4,
@@ -710,18 +710,18 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 38.3,
-      "percentile": 6.9,
+      "value": 41.7,
+      "percentile": 14.3,
       "zone": "偏弱",
       "mean": 51.5,
       "min": 28.2,
       "max": 86.5
     },
-    "consensus": "多周期偏弱 (看涨潜力)"
+    "consensus": "多周期不一致 (震荡)"
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 35.6,
+    "current_rsi": 44.4,
     "极度超卖": {
       "count": 7,
       "avg_5d_return": -1.32,
@@ -733,14 +733,14 @@
       "win_rate": 54.5
     },
     "接近超卖": {
-      "count": 13,
-      "avg_5d_return": -0.37,
-      "win_rate": 36.4
+      "count": 12,
+      "avg_5d_return": -0.14,
+      "win_rate": 40.0
     },
     "偏弱": {
-      "count": 20,
-      "avg_5d_return": -0.99,
-      "win_rate": 11.8
+      "count": 21,
+      "avg_5d_return": -0.91,
+      "win_rate": 16.7
     },
     "中性": {
       "count": 8,
@@ -749,9 +749,9 @@
     }
   },
   "weekly_rsi": {
-    "value": 29.6,
-    "percentile": 3.4,
-    "zone": "超卖",
+    "value": 32.7,
+    "percentile": 5.8,
+    "zone": "偏弱",
     "mean": 52.5,
     "min": 20.7,
     "max": 92.1,

@@ -3,49 +3,43 @@
   "asset_name": "景顺长城中证红利低波动100ETF",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 1587,
+  "total_records": 1588,
   "date_range": {
     "start": "2020-05-22",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "fund_years": 6.6,
   "data_quality": {
-    "data_source": "Eastmoney pingzhongdata + F10 tail",
+    "data_source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "latest_verified": true,
-    "expected_records": 1587,
-    "parsed_records": 1587,
+    "expected_records": 1588,
+    "parsed_records": 1588,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-29",
-    "price": 2.0514,
-    "display_nav": 1.4608,
-    "cumulative_nav": 2.0514,
-    "display_daily_change": -0.03,
-    "rsi": 59.1,
-    "rsi_7": 59.6,
-    "percentile": 70.1,
+    "date": "2026-12-30",
+    "price": 2.0676,
+    "display_nav": 1.477,
+    "cumulative_nav": 2.0676,
+    "display_daily_change": 0.79,
+    "rsi": 65.4,
+    "rsi_7": 72.2,
+    "percentile": 87.0,
     "status": "强势区",
     "suggestion": "可继续持有，关注回调机会",
-    "daily_change": -0.03,
-    "rsi_updated": "2026-12-29 13:53:50"
+    "daily_change": 0.79,
+    "rsi_updated": "2026-12-30 13:58:03"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-10",
-      "rsi": 62.1,
-      "percentile": 78.6
-    },
-    {
       "date": "2026-12-11",
       "rsi": 66.7,
-      "percentile": 89.6,
-      "daily_change": 0.63
+      "percentile": 89.6
     },
     {
       "date": "2026-12-14",
@@ -80,7 +74,7 @@
     {
       "date": "2026-12-21",
       "rsi": 54.6,
-      "percentile": 55.1,
+      "percentile": 55.0,
       "daily_change": -0.29
     },
     {
@@ -104,7 +98,7 @@
     {
       "date": "2026-12-25",
       "rsi": 57.8,
-      "percentile": 66.4,
+      "percentile": 66.3,
       "daily_change": 0.28
     },
     {
@@ -118,6 +112,12 @@
       "rsi": 59.1,
       "percentile": 70.1,
       "daily_change": -0.03
+    },
+    {
+      "date": "2026-12-30",
+      "rsi": 65.4,
+      "percentile": 87.0,
+      "daily_change": 0.79
     }
   ],
   "stats": {
@@ -125,7 +125,7 @@
     "median": 53.1,
     "min": 17.9,
     "max": 88.7,
-    "total": 1573,
+    "total": 1574,
     "oversold_pct": 1.7,
     "overbought_pct": 6.2,
     "percentile_values": {
@@ -145,11 +145,11 @@
       "70": 59.1,
       "75": 60.8,
       "80": 62.5,
-      "85": 64.5,
+      "85": 64.6,
       "90": 66.9,
       "95": 71.4
     },
-    "current_percentile": 70.1,
+    "current_percentile": 87.0,
     "distribution": [
       {
         "range": "15-20",
@@ -203,7 +203,7 @@
       },
       {
         "range": "65-70",
-        "count": 119,
+        "count": 120,
         "percent": 7.6
       },
       {
@@ -672,14 +672,14 @@
     }
   },
   "bollinger": {
-    "ma20": 2.0402,
-    "upper": 2.073,
-    "lower": 2.0074,
-    "current_price": 2.0514,
-    "percent_b": 67.1,
-    "bandwidth": 3.21,
-    "dist_to_lower": 2.19,
-    "dist_to_upper": -1.04,
+    "ma20": 2.0433,
+    "upper": 2.0742,
+    "lower": 2.0123,
+    "current_price": 2.0676,
+    "percent_b": 89.3,
+    "bandwidth": 3.03,
+    "dist_to_lower": 2.75,
+    "dist_to_upper": -0.32,
     "position": "中轨上方",
     "signal": "中性",
     "period": 20
@@ -687,17 +687,17 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 59.6,
-      "percentile": 64.6,
-      "zone": "偏强",
+      "value": 72.2,
+      "percentile": 87.9,
+      "zone": "超买",
       "mean": 53.1,
       "min": 8.1,
       "max": 96.5
     },
     "RSI_14": {
       "period": 14,
-      "value": 59.1,
-      "percentile": 70.1,
+      "value": 65.4,
+      "percentile": 87.0,
       "zone": "偏强",
       "mean": 53.1,
       "min": 17.9,
@@ -705,8 +705,8 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 58.5,
-      "percentile": 76.9,
+      "value": 61.5,
+      "percentile": 88.0,
       "zone": "偏强",
       "mean": 53.3,
       "min": 28.9,
@@ -716,19 +716,19 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 59.1,
+    "current_rsi": 65.4,
     "中性": {
-      "count": 17,
-      "avg_5d_return": 1.16,
-      "win_rate": 88.2
+      "count": 16,
+      "avg_5d_return": 1.11,
+      "win_rate": 87.5
     },
     "偏强": {
       "count": 31,
-      "avg_5d_return": 0.41,
-      "win_rate": 69.2
+      "avg_5d_return": 0.43,
+      "win_rate": 70.4
     },
     "接近超买": {
-      "count": 10,
+      "count": 11,
       "avg_5d_return": -0.72,
       "win_rate": 10.0
     },
@@ -739,8 +739,8 @@
     }
   },
   "weekly_rsi": {
-    "value": 62.9,
-    "percentile": 76.1,
+    "value": 65.3,
+    "percentile": 81.9,
     "zone": "偏强",
     "mean": 57.2,
     "min": 24.9,
