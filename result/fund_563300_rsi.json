@@ -1,104 +1,98 @@
 {
   "symbol": "563300",
-  "asset_name": "中证2000ETF华泰柏瑞",
+  "asset_name": "华泰柏瑞中证2000ETF",
   "data_type": "cn_fund",
   "data_type_label": "A股基金",
-  "total_records": 802,
+  "total_records": 803,
   "date_range": {
     "start": "2023-09-06",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "fund_years": 3.3,
   "data_quality": {
     "data_source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "latest_verified": true,
-    "expected_records": 802,
-    "parsed_records": 802,
+    "expected_records": 803,
+    "parsed_records": 803,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-30",
-    "price": 1.1202,
-    "display_nav": 1.1202,
-    "cumulative_nav": 1.1202,
-    "display_daily_change": -2.34,
-    "rsi": 39.5,
-    "rsi_7": 32.5,
-    "percentile": 16.6,
+    "date": "2026-12-31",
+    "price": 1.1482,
+    "display_nav": 1.1482,
+    "cumulative_nav": 1.1482,
+    "display_daily_change": 2.5,
+    "rsi": 45.1,
+    "rsi_7": 45.5,
+    "percentile": 29.4,
     "status": "弱势区",
     "suggestion": "可开始关注，等待更好入场点",
-    "daily_change": -2.34,
-    "rsi_updated": "2026-12-30 14:00:49"
+    "daily_change": 2.5,
+    "rsi_updated": "2026-12-31 13:56:11"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-11",
-      "rsi": 48.7,
-      "percentile": 41.0
-    },
-    {
       "date": "2026-12-14",
       "rsi": 49.9,
-      "percentile": 43.4,
-      "daily_change": 0.72
+      "percentile": 43.5
     },
     {
       "date": "2026-12-15",
       "rsi": 49.2,
-      "percentile": 42.1,
+      "percentile": 42.2,
       "daily_change": -0.4
     },
     {
       "date": "2026-12-16",
       "rsi": 48.3,
-      "percentile": 40.0,
+      "percentile": 40.1,
       "daily_change": -0.51
     },
     {
       "date": "2026-12-17",
       "rsi": 49.4,
-      "percentile": 42.4,
+      "percentile": 42.5,
       "daily_change": 0.56
     },
     {
       "date": "2026-12-18",
       "rsi": 47.9,
-      "percentile": 39.1,
+      "percentile": 39.2,
       "daily_change": -0.75
     },
     {
       "date": "2026-12-21",
       "rsi": 53.1,
-      "percentile": 54.3,
+      "percentile": 54.4,
       "daily_change": 2.53
     },
     {
       "date": "2026-12-22",
       "rsi": 49.5,
-      "percentile": 42.6,
+      "percentile": 42.7,
       "daily_change": -1.69
     },
     {
       "date": "2026-12-23",
       "rsi": 44.9,
-      "percentile": 28.7,
+      "percentile": 28.6,
       "daily_change": -2.39
     },
     {
       "date": "2026-12-24",
       "rsi": 47.4,
-      "percentile": 37.2,
+      "percentile": 37.3,
       "daily_change": 1.16
     },
     {
       "date": "2026-12-25",
       "rsi": 41.4,
-      "percentile": 20.1,
+      "percentile": 20.0,
       "daily_change": -3.4
     },
     {
@@ -118,6 +112,12 @@
       "rsi": 39.5,
       "percentile": 16.6,
       "daily_change": -2.34
+    },
+    {
+      "date": "2026-12-31",
+      "rsi": 45.1,
+      "percentile": 29.4,
+      "daily_change": 2.5
     }
   ],
   "stats": {
@@ -125,7 +125,7 @@
     "median": 51.7,
     "min": 14.9,
     "max": 88.8,
-    "total": 788,
+    "total": 789,
     "oversold_pct": 3.7,
     "overbought_pct": 6.6,
     "percentile_values": {
@@ -134,7 +134,7 @@
       "15": 38.9,
       "20": 41.4,
       "25": 43.9,
-      "30": 45.4,
+      "30": 45.3,
       "35": 46.8,
       "40": 48.3,
       "45": 50.3,
@@ -149,7 +149,7 @@
       "90": 66.5,
       "95": 71.5
     },
-    "current_percentile": 16.6,
+    "current_percentile": 29.4,
     "distribution": [
       {
         "range": "10-15",
@@ -188,8 +188,8 @@
       },
       {
         "range": "45-50",
-        "count": 113,
-        "percent": 14.3
+        "count": 114,
+        "percent": 14.4
       },
       {
         "range": "50-55",
@@ -209,7 +209,7 @@
       {
         "range": "65-70",
         "count": 43,
-        "percent": 5.5
+        "percent": 5.4
       },
       {
         "range": "70-75",
@@ -677,23 +677,23 @@
     }
   },
   "bollinger": {
-    "ma20": 1.1745,
-    "upper": 1.2273,
-    "lower": 1.1217,
-    "current_price": 1.1202,
-    "percent_b": -1.4,
-    "bandwidth": 8.99,
-    "dist_to_lower": -0.13,
-    "dist_to_upper": -8.72,
-    "position": "触及下轨",
-    "signal": "买入",
+    "ma20": 1.171,
+    "upper": 1.221,
+    "lower": 1.121,
+    "current_price": 1.1482,
+    "percent_b": 27.2,
+    "bandwidth": 8.54,
+    "dist_to_lower": 2.43,
+    "dist_to_upper": -5.96,
+    "position": "中轨下方",
+    "signal": "偏弱",
     "period": 20
   },
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 32.5,
-      "percentile": 13.7,
+      "value": 45.5,
+      "percentile": 35.8,
       "zone": "偏弱",
       "mean": 51.9,
       "min": 8.6,
@@ -701,8 +701,8 @@
     },
     "RSI_14": {
       "period": 14,
-      "value": 39.5,
-      "percentile": 16.6,
+      "value": 45.1,
+      "percentile": 29.4,
       "zone": "偏弱",
       "mean": 51.5,
       "min": 14.9,
@@ -710,8 +710,8 @@
     },
     "RSI_28": {
       "period": 28,
-      "value": 41.9,
-      "percentile": 13.6,
+      "value": 44.4,
+      "percentile": 20.1,
       "zone": "偏弱",
       "mean": 51.5,
       "min": 22.4,
@@ -721,7 +721,7 @@
   },
   "rolling_backtest": {
     "window_days": 60,
-    "current_rsi": 39.5,
+    "current_rsi": 45.1,
     "超卖": {
       "count": 4,
       "avg_5d_return": 1.17,
@@ -733,19 +733,19 @@
       "win_rate": 53.8
     },
     "偏弱": {
-      "count": 24,
-      "avg_5d_return": -3.22,
-      "win_rate": 25.0
+      "count": 23,
+      "avg_5d_return": -3.05,
+      "win_rate": 26.3
     },
     "中性": {
-      "count": 19,
-      "avg_5d_return": -3.1,
-      "win_rate": 27.8
+      "count": 20,
+      "avg_5d_return": -3.07,
+      "win_rate": 26.3
     }
   },
   "weekly_rsi": {
-    "value": 35.3,
-    "percentile": 8.3,
+    "value": 37.3,
+    "percentile": 15.3,
     "zone": "偏弱",
     "mean": 53.5,
     "min": 24.0,

@@ -1,99 +1,94 @@
 {
   "data_type": "cn_fund",
   "is_fund": true,
-  "total_records": 414,
+  "total_records": 415,
   "date_range": {
     "start": "2025-04-16",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
-  "latest_price": 1.1245,
-  "cumulative_nav": 1.1865,
-  "analysis_price": 1.1865,
-  "latest_date": "2026-12-30",
+  "latest_price": 1.1166,
+  "cumulative_nav": 1.1786,
+  "analysis_price": 1.1786,
+  "latest_date": "2026-12-31",
   "data_quality": {
-    "source": "Eastmoney pingzhongdata",
+    "source": "Eastmoney pingzhongdata + F10 tail",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "latest_verified": true,
-    "expected_records": 414,
-    "parsed_records": 414,
+    "expected_records": 415,
+    "parsed_records": 415,
     "max_gap_days": 11,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "ema": {
-    "EMA5": 1.1728,
-    "EMA5_prev": 1.166,
-    "EMA10": 1.1658,
-    "EMA10_prev": 1.1612,
-    "EMA20": 1.1598,
-    "EMA20_prev": 1.157,
-    "EMA50": 1.1513,
-    "EMA50_prev": 1.1499,
-    "EMA60": 1.1487,
-    "EMA60_prev": 1.1474,
-    "EMA100": 1.1388,
-    "EMA100_prev": 1.1378,
-    "EMA200": 1.1211,
-    "EMA200_prev": 1.1205
+    "EMA5": 1.1747,
+    "EMA5_prev": 1.1728,
+    "EMA10": 1.1682,
+    "EMA10_prev": 1.1658,
+    "EMA20": 1.1616,
+    "EMA20_prev": 1.1598,
+    "EMA50": 1.1524,
+    "EMA50_prev": 1.1513,
+    "EMA60": 1.1496,
+    "EMA60_prev": 1.1487,
+    "EMA100": 1.1396,
+    "EMA100_prev": 1.1388,
+    "EMA200": 1.1217,
+    "EMA200_prev": 1.1211
   },
   "ma_alignment": "多头排列",
   "price_vs_ma": {
     "EMA5": {
       "position": "上方",
-      "pct": 1.17
+      "pct": 0.33
     },
     "EMA10": {
       "position": "上方",
-      "pct": 1.78
+      "pct": 0.89
     },
     "EMA20": {
       "position": "上方",
-      "pct": 2.3
+      "pct": 1.46
     },
     "EMA50": {
       "position": "上方",
-      "pct": 3.06
+      "pct": 2.27
     },
     "EMA60": {
       "position": "上方",
-      "pct": 3.29
+      "pct": 2.52
     },
     "EMA100": {
       "position": "上方",
-      "pct": 4.19
+      "pct": 3.42
     },
     "EMA200": {
       "position": "上方",
-      "pct": 5.83
+      "pct": 5.07
     }
   },
   "ema60": {
-    "price": 1.1865,
-    "value": 1.1487,
-    "distance_pct": 3.29,
+    "price": 1.1786,
+    "value": 1.1496,
+    "distance_pct": 2.52,
     "price_source": "adj_nav"
   },
   "ma60": {
-    "price": 1.1865,
-    "value": 1.1487,
-    "distance_pct": 3.29,
+    "price": 1.1786,
+    "value": 1.1496,
+    "distance_pct": 2.52,
     "price_source": "adj_nav"
   },
   "macd": {
-    "DIF": 0.0063,
-    "DEA": 0.0033,
-    "MACD_hist": 0.0061,
-    "DIF_prev": 0.0045,
-    "DEA_prev": 0.0025,
+    "DIF": 0.007,
+    "DEA": 0.004,
+    "MACD_hist": 0.006,
+    "DIF_prev": 0.0063,
+    "DEA_prev": 0.0033,
     "signal": "DIF>DEA多头",
     "trend": [
-      {
-        "DIF": 0.002,
-        "DEA": 0.0013,
-        "hist": 0.0013
-      },
       {
         "DIF": 0.0026,
         "DEA": 0.0016,
@@ -113,6 +108,11 @@
         "DIF": 0.0063,
         "DEA": 0.0033,
         "hist": 0.0061
+      },
+      {
+        "DIF": 0.007,
+        "DEA": 0.004,
+        "hist": 0.006
       }
     ]
   },
@@ -124,18 +124,17 @@
   "adx": null,
   "mfi": null,
   "bollinger": {
-    "upper": 1.1773,
-    "ma20": 1.1562,
-    "lower": 1.1352,
-    "current_price": 1.1865,
-    "percent_b": 122.0,
-    "bandwidth": 3.64,
-    "dist_to_lower": 4.52,
-    "dist_to_upper": 0.79,
-    "position": "触及上轨",
+    "upper": 1.1804,
+    "ma20": 1.1579,
+    "lower": 1.1354,
+    "current_price": 1.1786,
+    "percent_b": 96.0,
+    "bandwidth": 3.89,
+    "dist_to_lower": 3.81,
+    "dist_to_upper": -0.15,
+    "position": "中轨上方",
     "series": {
       "dates": [
-        "2026-10-08",
         "2026-10-09",
         "2026-10-12",
         "2026-10-13",
@@ -194,10 +193,10 @@
         "2026-12-25",
         "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
       "upper": [
-        1.1544,
         1.1545,
         1.1562,
         1.1589,
@@ -256,10 +255,10 @@
         1.1637,
         1.1669,
         1.1705,
-        1.1773
+        1.1773,
+        1.1804
       ],
       "mid": [
-        1.1306,
         1.1307,
         1.1311,
         1.1322,
@@ -318,10 +317,10 @@
         1.1521,
         1.1531,
         1.1542,
-        1.1562
+        1.1562,
+        1.1579
       ],
       "lower": [
-        1.1068,
         1.1068,
         1.106,
         1.1055,
@@ -380,10 +379,10 @@
         1.1405,
         1.1393,
         1.1379,
-        1.1352
+        1.1352,
+        1.1354
       ],
       "price": [
-        1.1413,
         1.139,
         1.1523,
         1.152,
@@ -442,7 +441,8 @@
         1.164,
         1.1697,
         1.173,
-        1.1865
+        1.1865,
+        1.1786
       ]
     }
   },
@@ -450,12 +450,12 @@
   "volume": null,
   "volume_price": null,
   "change_stats": {
-    "5d": 2.07,
-    "10d": 2.91,
-    "20d": 3.58,
-    "50d": 4.19,
-    "100d": 8.89,
-    "200d": 7.43,
+    "5d": 1.79,
+    "10d": 2.81,
+    "20d": 2.93,
+    "50d": 4.97,
+    "100d": 8.84,
+    "200d": 5.32,
     "max_drawdown": -10.25
   },
   "support_resistance": {
@@ -475,27 +475,26 @@
       1.1189
     ],
     "resistances": [],
-    "current_price": 1.1865
+    "current_price": 1.1786
   },
   "trend_strength": {
     "direction": "上涨",
-    "strength": "弱",
-    "deviation_pct": 2.62,
-    "slope_10d": 3.5,
+    "strength": "无",
+    "deviation_pct": 1.79,
+    "slope_10d": 2.08,
     "ma_period": 20,
-    "ma_value": 1.1562
+    "ma_value": 1.1579
   },
   "rsi_divergence": null,
   "signal_summary": {
     "bull": 3,
-    "bear": 1,
+    "bear": 0,
     "overall": "偏多",
     "details": [
-      "价格触及布林带上轨",
       "均线多头排列"
     ]
   },
   "symbol": "563700",
-  "asset_name": "红利价值ETF易方达",
-  "ta_updated": "2026-12-30 14:01:08"
+  "asset_name": "易方达中证红利价值ETF",
+  "ta_updated": "2026-12-31 13:56:20"
 }

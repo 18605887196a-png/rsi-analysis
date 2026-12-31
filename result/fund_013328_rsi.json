@@ -3,49 +3,43 @@
   "asset_name": "嘉实全球价值股票(QDII)人民币",
   "data_type": "cn_auto",
   "data_type_label": "未知",
-  "total_records": 1196,
+  "total_records": 1197,
   "date_range": {
     "start": "2021-11-23",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "fund_years": 5.1,
   "data_quality": {
-    "data_source": "Eastmoney pingzhongdata + F10 tail",
+    "data_source": "Eastmoney pingzhongdata",
     "price_basis": "cumulative_nav",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "latest_verified": true,
-    "expected_records": 1196,
-    "parsed_records": 1196,
+    "expected_records": 1197,
+    "parsed_records": 1197,
     "max_gap_days": 14,
     "analysis_start_override": null,
     "source_history_start": null,
     "source_history_records": null
   },
   "latest": {
-    "date": "2026-12-29",
-    "price": 1.4235,
-    "display_nav": 1.4235,
-    "cumulative_nav": 1.4235,
-    "display_daily_change": -0.13,
+    "date": "2026-12-30",
+    "price": 1.4234,
+    "display_nav": 1.4234,
+    "cumulative_nav": 1.4234,
+    "display_daily_change": -0.01,
     "rsi": 45.1,
-    "rsi_7": 53.4,
+    "rsi_7": 53.2,
     "percentile": 27.5,
     "status": "弱势区",
     "suggestion": "可开始关注，等待更好入场点",
-    "daily_change": -0.13,
-    "rsi_updated": "2026-12-30 13:08:04"
+    "daily_change": -0.01,
+    "rsi_updated": "2026-12-31 13:04:55"
   },
   "recent_rsi": [
     {
-      "date": "2026-12-10",
-      "rsi": 28.2,
-      "percentile": 2.5
-    },
-    {
       "date": "2026-12-11",
       "rsi": 27.0,
-      "percentile": 1.9,
-      "daily_change": -0.34
+      "percentile": 1.9
     },
     {
       "date": "2026-12-14",
@@ -104,7 +98,7 @@
     {
       "date": "2026-12-25",
       "rsi": 46.8,
-      "percentile": 31.9,
+      "percentile": 32.0,
       "daily_change": -0.13
     },
     {
@@ -116,8 +110,14 @@
     {
       "date": "2026-12-29",
       "rsi": 45.1,
-      "percentile": 27.5,
+      "percentile": 27.6,
       "daily_change": -0.13
+    },
+    {
+      "date": "2026-12-30",
+      "rsi": 45.1,
+      "percentile": 27.5,
+      "daily_change": -0.01
     }
   ],
   "stats": {
@@ -125,21 +125,21 @@
     "median": 55.2,
     "min": 15.0,
     "max": 79.9,
-    "total": 1182,
+    "total": 1183,
     "oversold_pct": 3.4,
     "overbought_pct": 10.1,
     "percentile_values": {
       "5": 31.9,
       "10": 36.1,
-      "15": 39.0,
+      "15": 39.1,
       "20": 41.6,
       "25": 44.1,
-      "30": 46.1,
+      "30": 46.0,
       "35": 48.6,
       "40": 50.6,
       "45": 53.2,
       "50": 55.2,
-      "55": 57.1,
+      "55": 57.0,
       "60": 58.5,
       "65": 60.2,
       "70": 61.9,
@@ -174,7 +174,7 @@
       {
         "range": "35-40",
         "count": 94,
-        "percent": 8.0
+        "percent": 7.9
       },
       {
         "range": "40-45",
@@ -183,7 +183,7 @@
       },
       {
         "range": "45-50",
-        "count": 138,
+        "count": 139,
         "percent": 11.7
       },
       {
@@ -204,12 +204,12 @@
       {
         "range": "65-70",
         "count": 133,
-        "percent": 11.3
+        "percent": 11.2
       },
       {
         "range": "70-75",
         "count": 94,
-        "percent": 8.0
+        "percent": 7.9
       },
       {
         "range": "75-80",
@@ -621,14 +621,14 @@
     }
   },
   "bollinger": {
-    "ma20": 1.4196,
-    "upper": 1.4499,
-    "lower": 1.3892,
-    "current_price": 1.4235,
-    "percent_b": 56.5,
-    "bandwidth": 4.27,
-    "dist_to_lower": 2.47,
-    "dist_to_upper": -1.82,
+    "ma20": 1.4185,
+    "upper": 1.4468,
+    "lower": 1.3903,
+    "current_price": 1.4234,
+    "percent_b": 58.6,
+    "bandwidth": 3.99,
+    "dist_to_lower": 2.38,
+    "dist_to_upper": -1.62,
     "position": "中轨上方",
     "signal": "中性",
     "period": 20
@@ -636,8 +636,8 @@
   "multi_tf_rsi": {
     "RSI_7": {
       "period": 7,
-      "value": 53.4,
-      "percentile": 45.8,
+      "value": 53.2,
+      "percentile": 45.5,
       "zone": "偏强",
       "mean": 54.1,
       "min": 10.6,
@@ -688,7 +688,7 @@
     },
     "中性": {
       "count": 8,
-      "avg_5d_return": -3.39,
+      "avg_5d_return": -2.54,
       "win_rate": 0.0
     }
   },
